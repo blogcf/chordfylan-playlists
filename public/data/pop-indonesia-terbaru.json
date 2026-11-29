@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CNCtr9gGir7X7AMICLPLodgGEAE=&rs=AOn4CLATTggqTSNxwrkN_052_r6R374OrA&v=1795712435",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKCbstgGir7X7AMICLPLodgGEAE=&rs=AOn4CLCC_QZyjUs9tEtUynY6MpXJli8vIA&v=1795712435",
   "sourceCount": 90,
-  "updatedAt": "2026-11-29T07:41:09.782572+00:00",
+  "updatedAt": "2026-11-29T20:41:19.240381+00:00",
   "songs": [
     {
       "videoId": "Nl6puTsCxlM",
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "-lJ9osCpZCM",
-      "title": "BCL - Putusin Aja (Official Music Video)",
-      "channel": "IT'S ME BCL",
-      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "3ZhCLSFwTT8",
       "title": "“Yang Terindah” - Michela Thea Official Music Video ( cipt. Andi Budiawan)",
       "channel": "Michela Thea",
       "thumbnail": "https://i.ytimg.com/vi/3ZhCLSFwTT8/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "-lJ9osCpZCM",
+      "title": "BCL - Putusin Aja (Official Music Video)",
+      "channel": "IT'S ME BCL",
+      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
       "position": 20
     },
     {
@@ -290,38 +290,38 @@
       "position": 39
     },
     {
-      "videoId": "CFx2zEtKNlQ",
-      "title": "Giant Jay Ft. Dewanda Pratama  - Kalau Aku Lebih Darinya (Official Music Video)",
-      "channel": "POP ART | On Behalf Of HP MUSIC",
-      "thumbnail": "https://i.ytimg.com/vi/CFx2zEtKNlQ/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "yhxIMnHf-PE",
       "title": "Dadali - Aku Bisa Gila (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/yhxIMnHf-PE/mqdefault.jpg",
-      "position": 41
+      "position": 40
     },
     {
       "videoId": "aCPfrVDJH-A",
       "title": "Forevermore",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
-      "position": 42
+      "position": 41
     },
     {
       "videoId": "8qf8P62O7w4",
       "title": "Setengahku Dirimu",
       "channel": "Waode - Topic",
       "thumbnail": "https://i.ytimg.com/vi/8qf8P62O7w4/mqdefault.jpg",
-      "position": 43
+      "position": 42
     },
     {
       "videoId": "FmBlbqgouVc",
       "title": "Titi DJ, Winky Wiryawan - Gelagat Indah (Official Music Video)",
       "channel": "TITI DJ",
       "thumbnail": "https://i.ytimg.com/vi/FmBlbqgouVc/mqdefault.jpg",
+      "position": 43
+    },
+    {
+      "videoId": "9HykaeSrm_g",
+      "title": "Siapa Aku Sebenarnya?",
+      "channel": "Celyna Grace - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/9HykaeSrm_g/mqdefault.jpg",
       "position": 44
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "9HykaeSrm_g",
-      "title": "Siapa Aku Sebenarnya?",
-      "channel": "Celyna Grace - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/9HykaeSrm_g/mqdefault.jpg",
+      "videoId": "BcDL8b_mpJs",
+      "title": "Francis Karel - Purple Skies (Official Music Video)",
+      "channel": "Francis Karel",
+      "thumbnail": "https://i.ytimg.com/vi/BcDL8b_mpJs/mqdefault.jpg",
       "position": 49
     }
   ]

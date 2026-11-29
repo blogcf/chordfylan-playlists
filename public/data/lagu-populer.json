@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CNCtr9gGir7X7AMICPy3n9gGEAE=&rs=AOn4CLCpijYg_hkdmccyRAEJTOsM8I1Uyg&v=1795677180",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKCbstgGir7X7AMICPy3n9gGEAE=&rs=AOn4CLA0uhYNj6XD1x15bCUA2LG6ytNjlg&v=1795677180",
   "sourceCount": 75,
-  "updatedAt": "2026-11-29T07:41:09.268268+00:00",
+  "updatedAt": "2026-11-29T20:41:18.778424+00:00",
   "songs": [
     {
       "videoId": "7bEXD2NUO0k",
@@ -122,17 +122,17 @@
       "position": 15
     },
     {
-      "videoId": "Z1_wbKQRftM",
-      "title": "Yovie Widianto, Andi Rianto, Lyodra, Tiara, Ziva - Aku, Dirimu, Dirinya (Official Music Video)",
-      "channel": "Yovie Widianto",
-      "thumbnail": "https://i.ytimg.com/vi/Z1_wbKQRftM/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "tSA-rz_bsSg",
       "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
       "channel": "Piche Kota",
       "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
+      "position": 16
+    },
+    {
+      "videoId": "Z1_wbKQRftM",
+      "title": "Yovie Widianto, Andi Rianto, Lyodra, Tiara, Ziva - Aku, Dirimu, Dirinya (Official Music Video)",
+      "channel": "Yovie Widianto",
+      "thumbnail": "https://i.ytimg.com/vi/Z1_wbKQRftM/mqdefault.jpg",
       "position": 17
     },
     {
@@ -234,24 +234,24 @@
       "position": 31
     },
     {
+      "videoId": "Nl6puTsCxlM",
+      "title": "Raissa Anggiani - Selasa Lalu (Official Lyric Video)",
+      "channel": "RaissaAnggianiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/Nl6puTsCxlM/mqdefault.jpg",
+      "position": 32
+    },
+    {
       "videoId": "GgpMwVJYkcM",
       "title": "Salma Salsabil - maha benar (Official Music Video)",
       "channel": "Salma Salsabil",
       "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
-      "position": 32
+      "position": 33
     },
     {
       "videoId": "Uv5C4lV2f4k",
       "title": "Meiska - Aku Cuma Punya Hati (Official Lyric Visualizer)",
       "channel": "MeiskaVEVO",
       "thumbnail": "https://i.ytimg.com/vi/Uv5C4lV2f4k/mqdefault.jpg",
-      "position": 33
-    },
-    {
-      "videoId": "Nl6puTsCxlM",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Lyric Video)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/Nl6puTsCxlM/mqdefault.jpg",
       "position": 34
     },
     {
@@ -304,17 +304,17 @@
       "position": 41
     },
     {
-      "videoId": "JxHGVivrWNc",
-      "title": "no na - the one (Official Music Video)",
-      "channel": "no na",
-      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
-      "position": 42
-    },
-    {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 42
+    },
+    {
+      "videoId": "JxHGVivrWNc",
+      "title": "no na - the one (Official Music Video)",
+      "channel": "no na",
+      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
       "position": 43
     },
     {

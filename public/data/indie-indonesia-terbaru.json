@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CNCtr9gGir7X7AMICIzko9gGEAE=&rs=AOn4CLCGygi3pZrXP2WbGubN7IpPI7sCzg&v=1795748364",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKCbstgGir7X7AMICIzko9gGEAE=&rs=AOn4CLAF0SSKQb-0XCQFSAQyxisV-HDOnA&v=1795748364",
   "sourceCount": 70,
-  "updatedAt": "2026-11-29T07:41:10.168765+00:00",
+  "updatedAt": "2026-11-29T20:41:19.697684+00:00",
   "songs": [
     {
       "videoId": "cCfKi96h0hc",
@@ -199,17 +199,17 @@
       "position": 26
     },
     {
-      "videoId": "QYNswITGRa4",
-      "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
-      "channel": "Zeke and the Popo",
-      "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "WvDrwBBdgho",
       "title": "D’MASIV - Till We’re Old (Official Lyric Video)",
       "channel": "D'MASIV",
       "thumbnail": "https://i.ytimg.com/vi/WvDrwBBdgho/mqdefault.jpg",
+      "position": 27
+    },
+    {
+      "videoId": "QYNswITGRa4",
+      "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
+      "channel": "Zeke and the Popo",
+      "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
       "position": 28
     },
     {
@@ -325,17 +325,17 @@
       "position": 44
     },
     {
-      "videoId": "G4KkkWSC3iQ",
-      "title": "East & West",
-      "channel": "mpq - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/G4KkkWSC3iQ/mqdefault.jpg",
-      "position": 45
-    },
-    {
       "videoId": "JVYVBL_Tq2g",
       "title": "buram",
       "channel": "Drizzly - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JVYVBL_Tq2g/mqdefault.jpg",
+      "position": 45
+    },
+    {
+      "videoId": "G4KkkWSC3iQ",
+      "title": "East & West",
+      "channel": "mpq - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/G4KkkWSC3iQ/mqdefault.jpg",
       "position": 46
     },
     {
