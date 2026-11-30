@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKCbstgGir7X7AMICPy3n9gGEAE=&rs=AOn4CLA0uhYNj6XD1x15bCUA2LG6ytNjlg&v=1795677180",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CODstNgGir7X7AMICPy3n9gGEAE=&rs=AOn4CLDTE7GYumhF2TqcLr8vwbCyXPny4A&v=1795677180",
   "sourceCount": 75,
-  "updatedAt": "2026-11-29T20:41:18.778424+00:00",
+  "updatedAt": "2026-11-30T08:41:08.510164+00:00",
   "songs": [
     {
       "videoId": "7bEXD2NUO0k",
@@ -122,17 +122,17 @@
       "position": 15
     },
     {
-      "videoId": "tSA-rz_bsSg",
-      "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
-      "channel": "Piche Kota",
-      "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "Z1_wbKQRftM",
       "title": "Yovie Widianto, Andi Rianto, Lyodra, Tiara, Ziva - Aku, Dirimu, Dirinya (Official Music Video)",
       "channel": "Yovie Widianto",
       "thumbnail": "https://i.ytimg.com/vi/Z1_wbKQRftM/mqdefault.jpg",
+      "position": 16
+    },
+    {
+      "videoId": "tSA-rz_bsSg",
+      "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
+      "channel": "Piche Kota",
+      "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
       "position": 17
     },
     {
@@ -213,17 +213,17 @@
       "position": 28
     },
     {
-      "videoId": "VX6BnfI_E2c",
-      "title": "Paul Aro - Biar Kita Jadi Kenangan (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/VX6BnfI_E2c/mqdefault.jpg",
-      "position": 29
-    },
-    {
       "videoId": "cZcVa76PyOs",
       "title": "Fajar Noor - Salah Apa Aku (Official Album Visualizer)",
       "channel": "Fajar Noor",
       "thumbnail": "https://i.ytimg.com/vi/cZcVa76PyOs/mqdefault.jpg",
+      "position": 29
+    },
+    {
+      "videoId": "VX6BnfI_E2c",
+      "title": "Paul Aro - Biar Kita Jadi Kenangan (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/VX6BnfI_E2c/mqdefault.jpg",
       "position": 30
     },
     {
@@ -346,17 +346,17 @@
       "position": 47
     },
     {
-      "videoId": "vt7XYFl-xds",
-      "title": "Eltasya - Merayu Waktu (Official Lyric Video)",
-      "channel": "EltasyaVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/vt7XYFl-xds/mqdefault.jpg",
-      "position": 48
-    },
-    {
       "videoId": "pgctulw9RQc",
       "title": "[MV] Bagai Cinta Pertama - JKT48 Trainee",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/pgctulw9RQc/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "vt7XYFl-xds",
+      "title": "Eltasya - Merayu Waktu (Official Lyric Video)",
+      "channel": "EltasyaVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/vt7XYFl-xds/mqdefault.jpg",
       "position": 49
     }
   ]
