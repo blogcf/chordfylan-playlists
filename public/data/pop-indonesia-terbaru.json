@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CODstNgGir7X7AMICLPLodgGEAE=&rs=AOn4CLBCUf_OQ8meT8Sv4_5xQMcbvv0wkg&v=1795712435",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKjiuNgGir7X7AMICLPLodgGEAE=&rs=AOn4CLAEMOmNOZp6yZr9ETKbLijZWH-J9g&v=1795712435",
   "sourceCount": 90,
-  "updatedAt": "2026-11-30T08:41:08.973344+00:00",
+  "updatedAt": "2026-12-01T02:33:43.064578+00:00",
   "songs": [
     {
       "videoId": "Nl6puTsCxlM",
@@ -136,38 +136,38 @@
       "position": 17
     },
     {
-      "videoId": "UYDb8UvAVCc",
-      "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
-      "channel": "KELJO",
-      "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
-      "position": 18
-    },
-    {
       "videoId": "3ZhCLSFwTT8",
       "title": "“Yang Terindah” - Michela Thea Official Music Video ( cipt. Andi Budiawan)",
       "channel": "Michela Thea",
       "thumbnail": "https://i.ytimg.com/vi/3ZhCLSFwTT8/mqdefault.jpg",
-      "position": 19
+      "position": 18
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 20
+      "videoId": "UYDb8UvAVCc",
+      "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
+      "channel": "KELJO",
+      "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
+      "position": 19
     },
     {
       "videoId": "-lJ9osCpZCM",
       "title": "BCL - Putusin Aja (Official Music Video)",
       "channel": "IT'S ME BCL",
       "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
-      "position": 21
+      "position": 20
     },
     {
       "videoId": "LKzZissyz68",
       "title": "Apa Kabarmu?",
       "channel": "Alee - Topic",
       "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
+      "position": 21
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 22
     },
     {
@@ -206,17 +206,17 @@
       "position": 27
     },
     {
-      "videoId": "47ratCNh1Ok",
-      "title": "Yuna - Senjata (Official Video)",
-      "channel": "Yuna",
-      "thumbnail": "https://i.ytimg.com/vi/47ratCNh1Ok/mqdefault.jpg",
-      "position": 28
-    },
-    {
       "videoId": "Z0v3DAh_DFw",
       "title": "PUTRI ARIANI - HOLDING ON (Official Lyric Video)",
       "channel": "Putri Ariani",
       "thumbnail": "https://i.ytimg.com/vi/Z0v3DAh_DFw/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "47ratCNh1Ok",
+      "title": "Yuna - Senjata (Official Video)",
+      "channel": "Yuna",
+      "thumbnail": "https://i.ytimg.com/vi/47ratCNh1Ok/mqdefault.jpg",
       "position": 29
     },
     {
@@ -255,10 +255,10 @@
       "position": 34
     },
     {
-      "videoId": "4lEmo0Vo8Os",
-      "title": "MANTRA NUSANTARA - AVIWKILA (Official Lyric Video)",
-      "channel": "Aviwkila",
-      "thumbnail": "https://i.ytimg.com/vi/4lEmo0Vo8Os/mqdefault.jpg",
+      "videoId": "2CPVQCioK5I",
+      "title": "Astrid & Adrian Martadinata - Kuingin Kau Tau (Official Music Video)",
+      "channel": "AstriD Music",
+      "thumbnail": "https://i.ytimg.com/vi/2CPVQCioK5I/mqdefault.jpg",
       "position": 35
     },
     {
@@ -269,17 +269,17 @@
       "position": 36
     },
     {
-      "videoId": "2CPVQCioK5I",
-      "title": "Astrid & Adrian Martadinata - Kuingin Kau Tau (Official Music Video)",
-      "channel": "AstriD Music",
-      "thumbnail": "https://i.ytimg.com/vi/2CPVQCioK5I/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "FRewI3Mq6MU",
       "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
       "channel": "Emotion Entertainment",
       "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "4lEmo0Vo8Os",
+      "title": "MANTRA NUSANTARA - AVIWKILA (Official Lyric Video)",
+      "channel": "Aviwkila",
+      "thumbnail": "https://i.ytimg.com/vi/4lEmo0Vo8Os/mqdefault.jpg",
       "position": 38
     },
     {
@@ -332,24 +332,24 @@
       "position": 45
     },
     {
+      "videoId": "f18zZojAC08",
+      "title": "Apa Saja, Bisa! | Dance Version Video",
+      "channel": "Glitter Official",
+      "thumbnail": "https://i.ytimg.com/vi/f18zZojAC08/mqdefault.jpg",
+      "position": 46
+    },
+    {
       "videoId": "VcQ6UI5k3UI",
       "title": "ANGEL PIETERS - RUMAH SENDIRI (OFFICIAL LYRIC VIDEO)",
       "channel": "Angel Pieters",
       "thumbnail": "https://i.ytimg.com/vi/VcQ6UI5k3UI/mqdefault.jpg",
-      "position": 46
+      "position": 47
     },
     {
       "videoId": "KdP4uUcRtIc",
       "title": "Luka Terakhir",
       "channel": "Sheera - Topic",
       "thumbnail": "https://i.ytimg.com/vi/KdP4uUcRtIc/mqdefault.jpg",
-      "position": 47
-    },
-    {
-      "videoId": "f18zZojAC08",
-      "title": "Apa Saja, Bisa! | Dance Version Video",
-      "channel": "Glitter Official",
-      "thumbnail": "https://i.ytimg.com/vi/f18zZojAC08/mqdefault.jpg",
       "position": 48
     },
     {

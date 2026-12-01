@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CODstNgGir7X7AMICIzko9gGEAE=&rs=AOn4CLCl8vSz0AJkY_oHVmu_kuLPS6VuHQ&v=1795748364",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKjiuNgGir7X7AMICIzko9gGEAE=&rs=AOn4CLAf1k5WfHtigNOebXIHOwx6dJN4og&v=1795748364",
   "sourceCount": 70,
-  "updatedAt": "2026-11-30T08:41:09.365428+00:00",
+  "updatedAt": "2026-12-01T02:33:43.526576+00:00",
   "songs": [
     {
       "videoId": "cCfKi96h0hc",
@@ -150,24 +150,24 @@
       "position": 19
     },
     {
+      "videoId": "1lXrva9pG3Y",
+      "title": "terabas",
+      "channel": "Lafa Pratomo - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/1lXrva9pG3Y/mqdefault.jpg",
+      "position": 20
+    },
+    {
       "videoId": "UGoXO70bvIo",
       "title": "Arash Buana - Sea (Official Lyric Video)",
       "channel": "Arash Buana",
       "thumbnail": "https://i.ytimg.com/vi/UGoXO70bvIo/mqdefault.jpg",
-      "position": 20
+      "position": 21
     },
     {
       "videoId": "FcNw3NrAqLk",
       "title": "Dogs Are Always True",
       "channel": "Lafa Pratomo - Topic",
       "thumbnail": "https://i.ytimg.com/vi/FcNw3NrAqLk/mqdefault.jpg",
-      "position": 21
-    },
-    {
-      "videoId": "1lXrva9pG3Y",
-      "title": "terabas",
-      "channel": "Lafa Pratomo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/1lXrva9pG3Y/mqdefault.jpg",
       "position": 22
     },
     {
@@ -227,17 +227,17 @@
       "position": 30
     },
     {
-      "videoId": "Z9NGrCfZmR8",
-      "title": "The Midnight Darlings - What If We Met Sooner? (Official Lyric Video)",
-      "channel": "The Midnight Darlings",
-      "thumbnail": "https://i.ytimg.com/vi/Z9NGrCfZmR8/mqdefault.jpg",
-      "position": 31
-    },
-    {
       "videoId": "zaqIjFOSuh8",
       "title": "THE BRANDALS feat. SUKATANI - JARI KASAR (Official Music Video)",
       "channel": "The Brandals",
       "thumbnail": "https://i.ytimg.com/vi/zaqIjFOSuh8/mqdefault.jpg",
+      "position": 31
+    },
+    {
+      "videoId": "Z9NGrCfZmR8",
+      "title": "The Midnight Darlings - What If We Met Sooner? (Official Lyric Video)",
+      "channel": "The Midnight Darlings",
+      "thumbnail": "https://i.ytimg.com/vi/Z9NGrCfZmR8/mqdefault.jpg",
       "position": 32
     },
     {
@@ -248,10 +248,10 @@
       "position": 33
     },
     {
-      "videoId": "5uwQ0tSexrM",
-      "title": "Semasa",
-      "channel": "Rio Clappy - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/5uwQ0tSexrM/mqdefault.jpg",
+      "videoId": "7U6wfc8C3C0",
+      "title": "Drizzly - buram (Official Lyric Video)",
+      "channel": "Drizzly.",
+      "thumbnail": "https://i.ytimg.com/vi/7U6wfc8C3C0/mqdefault.jpg",
       "position": 34
     },
     {
@@ -262,10 +262,10 @@
       "position": 35
     },
     {
-      "videoId": "9aOhAuYCQ1Y",
-      "title": "ttturbo - Jangan Ganggu Hari Ini (Official Music Video)",
-      "channel": "ttturbo",
-      "thumbnail": "https://i.ytimg.com/vi/9aOhAuYCQ1Y/mqdefault.jpg",
+      "videoId": "5uwQ0tSexrM",
+      "title": "Semasa",
+      "channel": "Rio Clappy - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/5uwQ0tSexrM/mqdefault.jpg",
       "position": 36
     },
     {
@@ -276,45 +276,45 @@
       "position": 37
     },
     {
+      "videoId": "9aOhAuYCQ1Y",
+      "title": "ttturbo - Jangan Ganggu Hari Ini (Official Music Video)",
+      "channel": "ttturbo",
+      "thumbnail": "https://i.ytimg.com/vi/9aOhAuYCQ1Y/mqdefault.jpg",
+      "position": 38
+    },
+    {
       "videoId": "o-ePFlAgdyc",
       "title": "Arah Pulang - Kemarau dan Sang Penghujan | Official Lyric Video",
       "channel": "Aquarius Musikindo",
       "thumbnail": "https://i.ytimg.com/vi/o-ePFlAgdyc/mqdefault.jpg",
-      "position": 38
+      "position": 39
     },
     {
       "videoId": "n_Fk82dFs_o",
       "title": "Navicula - Rumah",
       "channel": "Navicula Music",
       "thumbnail": "https://i.ytimg.com/vi/n_Fk82dFs_o/mqdefault.jpg",
-      "position": 39
+      "position": 40
     },
     {
       "videoId": "-JUrkl5mowM",
       "title": "The Midnight Darlings - It’s You (Official Lyric Video)",
       "channel": "The Midnight Darlings",
       "thumbnail": "https://i.ytimg.com/vi/-JUrkl5mowM/mqdefault.jpg",
-      "position": 40
+      "position": 41
     },
     {
       "videoId": "br3qj7tku1k",
       "title": "Paul Partohap - SUPRISE SUPRISE! (Lyric Video)",
       "channel": "paul partohap",
       "thumbnail": "https://i.ytimg.com/vi/br3qj7tku1k/mqdefault.jpg",
-      "position": 41
+      "position": 42
     },
     {
       "videoId": "CJdE3TosBC8",
       "title": "Ravi Andika - Bulan Biru (Official Lyric Video)",
       "channel": "Ravi Andika",
       "thumbnail": "https://i.ytimg.com/vi/CJdE3TosBC8/mqdefault.jpg",
-      "position": 42
-    },
-    {
-      "videoId": "E1ShNzjFVEA",
-      "title": "More on Mumbles - Setidaknya Kita Selamat (Lyric Video)",
-      "channel": "More on Mumbles",
-      "thumbnail": "https://i.ytimg.com/vi/E1ShNzjFVEA/mqdefault.jpg",
       "position": 43
     },
     {
@@ -325,24 +325,24 @@
       "position": 44
     },
     {
+      "videoId": "E1ShNzjFVEA",
+      "title": "More on Mumbles - Setidaknya Kita Selamat (Lyric Video)",
+      "channel": "More on Mumbles",
+      "thumbnail": "https://i.ytimg.com/vi/E1ShNzjFVEA/mqdefault.jpg",
+      "position": 45
+    },
+    {
       "videoId": "sXUe22wn3wE",
       "title": "Safe Around You",
       "channel": "Blind Phase - Topic",
       "thumbnail": "https://i.ytimg.com/vi/sXUe22wn3wE/mqdefault.jpg",
-      "position": 45
+      "position": 46
     },
     {
       "videoId": "G4KkkWSC3iQ",
       "title": "East & West",
       "channel": "mpq - Topic",
       "thumbnail": "https://i.ytimg.com/vi/G4KkkWSC3iQ/mqdefault.jpg",
-      "position": 46
-    },
-    {
-      "videoId": "JVYVBL_Tq2g",
-      "title": "buram",
-      "channel": "Drizzly - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/JVYVBL_Tq2g/mqdefault.jpg",
       "position": 47
     },
     {
