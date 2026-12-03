@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLCTvtgGir7X7AMICPy3n9gGEAE=&rs=AOn4CLBXuAd2xFX9_98EKnhTFiYuT3MuTQ&v=1795677180",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CPy7xNgGir7X7AMICPy3n9gGEAE=&rs=AOn4CLByMntTJkb_lTb95d08Xb0gJs4zAg&v=1795677180",
   "sourceCount": 75,
-  "updatedAt": "2026-12-02T03:00:31.502569+00:00",
+  "updatedAt": "2026-12-03T07:48:07.260815+00:00",
   "songs": [
     {
       "videoId": "7bEXD2NUO0k",
@@ -45,10 +45,10 @@
       "position": 4
     },
     {
-      "videoId": "rvFKbsRLopw",
-      "title": "Kau Yang Utama",
-      "channel": "Syahrini - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/rvFKbsRLopw/mqdefault.jpg",
+      "videoId": "sz5cibo858o",
+      "title": "Syahrini - Kau Yang Utama (Official Music Video)",
+      "channel": "The Princess Syahrini",
+      "thumbnail": "https://i.ytimg.com/vi/sz5cibo858o/mqdefault.jpg",
       "position": 5
     },
     {
@@ -255,17 +255,17 @@
       "position": 34
     },
     {
-      "videoId": "Nl6puTsCxlM",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Lyric Video)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/Nl6puTsCxlM/mqdefault.jpg",
-      "position": 35
-    },
-    {
       "videoId": "W1lvPw3ejuA",
       "title": "Salma Salsabil - Hatchu!! (Official Music Video)",
       "channel": "Salma Salsabil",
       "thumbnail": "https://i.ytimg.com/vi/W1lvPw3ejuA/mqdefault.jpg",
+      "position": 35
+    },
+    {
+      "videoId": "KpkR77OdOeo",
+      "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
       "position": 36
     },
     {
@@ -276,17 +276,17 @@
       "position": 37
     },
     {
-      "videoId": "KpkR77OdOeo",
-      "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
-      "channel": "Musica Studios",
-      "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
-      "position": 38
-    },
-    {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 38
+    },
+    {
+      "videoId": "EUG0C05gCkw",
+      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
       "position": 39
     },
     {
@@ -311,52 +311,52 @@
       "position": 42
     },
     {
-      "videoId": "EUG0C05gCkw",
-      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
-      "position": 43
-    },
-    {
       "videoId": "y2w-ai_jdMs",
       "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
       "channel": "POPS Music Indonesia",
       "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 44
+      "position": 43
     },
     {
       "videoId": "-lJ9osCpZCM",
       "title": "BCL - Putusin Aja (Official Music Video)",
       "channel": "IT'S ME BCL",
       "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
-      "position": 45
+      "position": 44
     },
     {
       "videoId": "azZTfgTifDY",
       "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
       "channel": "Musica Studios",
       "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
-      "position": 46
+      "position": 45
     },
     {
       "videoId": "R3N_vMzQpwA",
       "title": "Andien - Naksir (Official Music Video)",
       "channel": "Andien",
       "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
-      "position": 47
+      "position": 46
     },
     {
       "videoId": "pgctulw9RQc",
       "title": "[MV] Bagai Cinta Pertama - JKT48 Trainee",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/pgctulw9RQc/mqdefault.jpg",
-      "position": 48
+      "position": 47
     },
     {
       "videoId": "vt7XYFl-xds",
       "title": "Eltasya - Merayu Waktu (Official Lyric Video)",
       "channel": "EltasyaVEVO",
       "thumbnail": "https://i.ytimg.com/vi/vt7XYFl-xds/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "9rIvtjjbF18",
+      "title": "Vanessa Zee, Rony Parulian - Takkan Terulang (Official Video)",
+      "channel": "Vanessa Zee",
+      "thumbnail": "https://i.ytimg.com/vi/9rIvtjjbF18/mqdefault.jpg",
       "position": 49
     }
   ]
