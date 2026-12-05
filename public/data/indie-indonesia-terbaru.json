@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CICJz9gGir7X7AMICLPAxtgGEAE=&rs=AOn4CLD7F3KEQ7SXXh0DSljM4AB4DJf-LA&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKDt0dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLBExEhNbk_LO28uTjZeqjv9p_BbiA&v=1796317235",
   "sourceCount": 70,
-  "updatedAt": "2026-12-05T08:01:19.649777+00:00",
+  "updatedAt": "2026-12-05T20:40:49.877109+00:00",
   "songs": [
     {
       "videoId": "WIbU-ThdqEM",
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "YixqkYexu2g",
-      "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
-      "channel": "Barasuara",
-      "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "d176Ll6TaZ0",
       "title": "The World Today",
       "channel": "Themilo - Topic",
       "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "YixqkYexu2g",
+      "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
+      "channel": "Barasuara",
+      "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
       "position": 26
     },
     {
