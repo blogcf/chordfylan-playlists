@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKTRzNgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLAL2lI_xezhHWG7JJtDcc5E21hSpA&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CICJz9gGir7X7AMICLPAxtgGEAE=&rs=AOn4CLB5kL1IdON9SulEFmo_cbFw2iuJNg&v=1796317235",
   "sourceCount": 75,
-  "updatedAt": "2026-12-04T20:58:45.806506+00:00",
+  "updatedAt": "2026-12-05T08:01:18.894935+00:00",
   "songs": [
     {
       "videoId": "M-Kap_WNKbM",
@@ -262,10 +262,10 @@
       "position": 35
     },
     {
-      "videoId": "3nl2UN2iuLY",
-      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
-      "channel": "Nuca",
-      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "videoId": "i_lUqe8ds1I",
+      "title": "eńau & Momo - Sudah Tahu Tuhan Kita Berbeda (Official Music Video)",
+      "channel": "Aku eńau",
+      "thumbnail": "https://i.ytimg.com/vi/i_lUqe8ds1I/mqdefault.jpg",
       "position": 36
     },
     {
@@ -276,10 +276,10 @@
       "position": 37
     },
     {
-      "videoId": "i_lUqe8ds1I",
-      "title": "eńau & Momo - Sudah Tahu Tuhan Kita Berbeda (Official Music Video)",
-      "channel": "Aku eńau",
-      "thumbnail": "https://i.ytimg.com/vi/i_lUqe8ds1I/mqdefault.jpg",
+      "videoId": "3nl2UN2iuLY",
+      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
+      "channel": "Nuca",
+      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
       "position": 38
     },
     {
@@ -297,17 +297,17 @@
       "position": 40
     },
     {
-      "videoId": "XmLbUPr6b2Q",
-      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
-      "channel": "MarioGKlauVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
-      "position": 41
-    },
-    {
       "videoId": "nbUE35zu2PQ",
       "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
       "channel": "Lyodra Official",
       "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "XmLbUPr6b2Q",
+      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
+      "channel": "MarioGKlauVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
       "position": 42
     },
     {

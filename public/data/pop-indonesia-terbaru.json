@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKTRzNgGir7X7AMICOfdyNgGEAE=&rs=AOn4CLB40FJWOiWd_op4HsmHwqYbm-GIog&v=1796353767",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CICJz9gGir7X7AMICOfdyNgGEAE=&rs=AOn4CLCEUbGu1mJnI4LxVAixptTZcRSLvg&v=1796353767",
   "sourceCount": 81,
-  "updatedAt": "2026-12-04T20:58:46.409815+00:00",
+  "updatedAt": "2026-12-05T08:01:19.296492+00:00",
   "songs": [
     {
       "videoId": "2BgtEVcRFZE",
@@ -101,17 +101,17 @@
       "position": 12
     },
     {
-      "videoId": "PNtiPo1AHik",
-      "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
-      "channel": "ascadamusik",
-      "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
-      "position": 13
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 13
+    },
+    {
+      "videoId": "PNtiPo1AHik",
+      "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
+      "channel": "ascadamusik",
+      "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
       "position": 14
     },
     {
@@ -136,17 +136,17 @@
       "position": 17
     },
     {
-      "videoId": "y2w-ai_jdMs",
-      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
-      "channel": "POPS Music Indonesia",
-      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 18
-    },
-    {
       "videoId": "LKzZissyz68",
       "title": "Apa Kabarmu?",
       "channel": "Alee - Topic",
       "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
+      "position": 18
+    },
+    {
+      "videoId": "y2w-ai_jdMs",
+      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
+      "channel": "POPS Music Indonesia",
+      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
       "position": 19
     },
     {
@@ -157,17 +157,17 @@
       "position": 20
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 21
-    },
-    {
       "videoId": "-lJ9osCpZCM",
       "title": "BCL - Putusin Aja (Official Music Video)",
       "channel": "IT'S ME BCL",
       "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
+      "position": 21
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 22
     },
     {
@@ -227,24 +227,24 @@
       "position": 30
     },
     {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
-      "position": 31
-    },
-    {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
-      "position": 32
+      "position": 31
     },
     {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 32
+    },
+    {
+      "videoId": "yFs1UytPgMo",
+      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
+      "channel": "RaissaAnggianiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
       "position": 33
     },
     {
@@ -297,17 +297,17 @@
       "position": 40
     },
     {
-      "videoId": "aCPfrVDJH-A",
-      "title": "Forevermore",
-      "channel": "Kaleb J - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
-      "position": 41
-    },
-    {
       "videoId": "8qf8P62O7w4",
       "title": "Setengahku Dirimu",
       "channel": "Waode - Topic",
       "thumbnail": "https://i.ytimg.com/vi/8qf8P62O7w4/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "aCPfrVDJH-A",
+      "title": "Forevermore",
+      "channel": "Kaleb J - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
       "position": 42
     },
     {
