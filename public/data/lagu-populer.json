@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKDt0dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLDqnnkVNJwz-4JPWNyh957jNZq9Yg&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CPyk1NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLAXyu8X-yudyxOgI-8HSg5iwR9B3A&v=1796317235",
   "sourceCount": 75,
-  "updatedAt": "2026-12-05T20:40:49.012761+00:00",
+  "updatedAt": "2026-12-06T07:47:54.162949+00:00",
   "songs": [
     {
       "videoId": "M-Kap_WNKbM",
@@ -206,17 +206,17 @@
       "position": 27
     },
     {
-      "videoId": "EnNAUCtR4vI",
-      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
-      "channel": "Rizky Febian",
-      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
-      "position": 28
-    },
-    {
       "videoId": "cZcVa76PyOs",
       "title": "Fajar Noor - Salah Apa Aku (Official Album Visualizer)",
       "channel": "Fajar Noor",
       "thumbnail": "https://i.ytimg.com/vi/cZcVa76PyOs/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "EnNAUCtR4vI",
+      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
+      "channel": "Rizky Febian",
+      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
       "position": 29
     },
     {
@@ -241,17 +241,17 @@
       "position": 32
     },
     {
-      "videoId": "GgpMwVJYkcM",
-      "title": "Salma Salsabil - maha benar (Official Music Video)",
-      "channel": "Salma Salsabil",
-      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
-      "position": 33
-    },
-    {
       "videoId": "pP5gYltKGJE",
       "title": "Rony Parulian - Februari (Official Album Visualizer)",
       "channel": "Rony Parulian",
       "thumbnail": "https://i.ytimg.com/vi/pP5gYltKGJE/mqdefault.jpg",
+      "position": 33
+    },
+    {
+      "videoId": "GgpMwVJYkcM",
+      "title": "Salma Salsabil - maha benar (Official Music Video)",
+      "channel": "Salma Salsabil",
+      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
       "position": 34
     },
     {
@@ -262,17 +262,17 @@
       "position": 35
     },
     {
-      "videoId": "i_lUqe8ds1I",
-      "title": "eńau & Momo - Sudah Tahu Tuhan Kita Berbeda (Official Music Video)",
-      "channel": "Aku eńau",
-      "thumbnail": "https://i.ytimg.com/vi/i_lUqe8ds1I/mqdefault.jpg",
-      "position": 36
-    },
-    {
       "videoId": "KpkR77OdOeo",
       "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
       "channel": "Musica Studios",
       "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
+      "position": 36
+    },
+    {
+      "videoId": "i_lUqe8ds1I",
+      "title": "eńau & Momo - Sudah Tahu Tuhan Kita Berbeda (Official Music Video)",
+      "channel": "Aku eńau",
+      "thumbnail": "https://i.ytimg.com/vi/i_lUqe8ds1I/mqdefault.jpg",
       "position": 37
     },
     {
@@ -290,17 +290,17 @@
       "position": 39
     },
     {
-      "videoId": "JxHGVivrWNc",
-      "title": "no na - the one (Official Music Video)",
-      "channel": "no na",
-      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "nbUE35zu2PQ",
       "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
       "channel": "Lyodra Official",
       "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "JxHGVivrWNc",
+      "title": "no na - the one (Official Music Video)",
+      "channel": "no na",
+      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
       "position": 41
     },
     {

@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKDt0dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLBExEhNbk_LO28uTjZeqjv9p_BbiA&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CPyk1NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLBWciaj-MAwoxSVyV9SI_E-0-bAeg&v=1796317235",
   "sourceCount": 70,
-  "updatedAt": "2026-12-05T20:40:49.877109+00:00",
+  "updatedAt": "2026-12-06T07:47:55.114252+00:00",
   "songs": [
     {
       "videoId": "WIbU-ThdqEM",
@@ -129,17 +129,17 @@
       "position": 16
     },
     {
-      "videoId": "o8V3h-XWIfU",
-      "title": "Senja di Bulan November",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
-      "position": 17
-    },
-    {
       "videoId": "ZK8dboHDw5Y",
       "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
       "channel": "Mitty Zasia",
       "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
+      "position": 17
+    },
+    {
+      "videoId": "o8V3h-XWIfU",
+      "title": "Senja di Bulan November",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
       "position": 18
     },
     {
