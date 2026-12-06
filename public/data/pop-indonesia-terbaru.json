@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CPyk1NgGir7X7AMICOfdyNgGEAE=&rs=AOn4CLBhy3ixX4YQl-cfX391Or-AgUOR7g&v=1796353767",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKCQ19gGir7X7AMICOfdyNgGEAE=&rs=AOn4CLC6IYV3yE9Jbg2r5jrYEE44dq2u2g&v=1796353767",
   "sourceCount": 81,
-  "updatedAt": "2026-12-06T07:47:54.696599+00:00",
+  "updatedAt": "2026-12-06T20:42:36.836344+00:00",
   "songs": [
     {
       "videoId": "2BgtEVcRFZE",
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "y2w-ai_jdMs",
-      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
-      "channel": "POPS Music Indonesia",
-      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "UYDb8UvAVCc",
       "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "y2w-ai_jdMs",
+      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
+      "channel": "POPS Music Indonesia",
+      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
       "position": 20
     },
     {
@@ -227,17 +227,17 @@
       "position": 30
     },
     {
-      "videoId": "B0dHBemiP4E",
-      "title": "GME - Sudah (Official Lyric Video)",
-      "channel": "GME Official",
-      "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
-      "position": 31
-    },
-    {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 31
+    },
+    {
+      "videoId": "B0dHBemiP4E",
+      "title": "GME - Sudah (Official Lyric Video)",
+      "channel": "GME Official",
+      "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
       "position": 32
     },
     {
@@ -262,24 +262,24 @@
       "position": 35
     },
     {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
-      "position": 36
-    },
-    {
       "videoId": "4lEmo0Vo8Os",
       "title": "MANTRA NUSANTARA - AVIWKILA (Official Lyric Video)",
       "channel": "Aviwkila",
       "thumbnail": "https://i.ytimg.com/vi/4lEmo0Vo8Os/mqdefault.jpg",
-      "position": 37
+      "position": 36
     },
     {
       "videoId": "exJc3UYW8Cg",
       "title": "MALIQ & D'Essentials - Life is Madness (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/exJc3UYW8Cg/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "yFs1UytPgMo",
+      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
+      "channel": "RaissaAnggianiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
       "position": 38
     },
     {
