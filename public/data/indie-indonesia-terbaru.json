@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKCQ19gGir7X7AMICLPAxtgGEAE=&rs=AOn4CLCJb3fdRvxYYElA4erCK2tRM5ygWA&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CIjd2dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLBXB-EYYFAwLTXXaRVOwtJwErCp1Q&v=1796317235",
   "sourceCount": 70,
-  "updatedAt": "2026-12-06T20:42:37.211284+00:00",
+  "updatedAt": "2026-12-07T08:32:54.428867+00:00",
   "songs": [
     {
       "videoId": "WIbU-ThdqEM",
@@ -129,17 +129,17 @@
       "position": 16
     },
     {
-      "videoId": "o8V3h-XWIfU",
-      "title": "Senja di Bulan November",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
-      "position": 17
-    },
-    {
       "videoId": "ZK8dboHDw5Y",
       "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
       "channel": "Mitty Zasia",
       "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
+      "position": 17
+    },
+    {
+      "videoId": "o8V3h-XWIfU",
+      "title": "Senja di Bulan November",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
       "position": 18
     },
     {
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "d176Ll6TaZ0",
-      "title": "The World Today",
-      "channel": "Themilo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "YixqkYexu2g",
       "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
       "channel": "Barasuara",
       "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "d176Ll6TaZ0",
+      "title": "The World Today",
+      "channel": "Themilo - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
       "position": 26
     },
     {
@@ -255,17 +255,17 @@
       "position": 34
     },
     {
-      "videoId": "Z9NGrCfZmR8",
-      "title": "The Midnight Darlings - What If We Met Sooner? (Official Lyric Video)",
-      "channel": "The Midnight Darlings",
-      "thumbnail": "https://i.ytimg.com/vi/Z9NGrCfZmR8/mqdefault.jpg",
-      "position": 35
-    },
-    {
       "videoId": "NzTBePa7qv0",
       "title": "Hawa",
       "channel": "Havva - Topic",
       "thumbnail": "https://i.ytimg.com/vi/NzTBePa7qv0/mqdefault.jpg",
+      "position": 35
+    },
+    {
+      "videoId": "Z9NGrCfZmR8",
+      "title": "The Midnight Darlings - What If We Met Sooner? (Official Lyric Video)",
+      "channel": "The Midnight Darlings",
+      "thumbnail": "https://i.ytimg.com/vi/Z9NGrCfZmR8/mqdefault.jpg",
       "position": 36
     },
     {
