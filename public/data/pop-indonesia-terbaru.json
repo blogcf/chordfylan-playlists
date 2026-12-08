@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKTQ3dgGir7X7AMICOfdyNgGEAE=&rs=AOn4CLDNWELZZYf_h_Fd1EZjA3yVWNckQQ&v=1796353767",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKyg4dgGir7X7AMICOfdyNgGEAE=&rs=AOn4CLAMUtaUzDNf5gJ3IG0KAzxJwcDYaQ&v=1796353767",
   "sourceCount": 81,
-  "updatedAt": "2026-12-08T02:17:33.891795+00:00",
+  "updatedAt": "2026-12-08T18:45:27.641954+00:00",
   "songs": [
     {
       "videoId": "2BgtEVcRFZE",
@@ -87,17 +87,17 @@
       "position": 10
     },
     {
-      "videoId": "-3-GD7brLI4",
-      "title": "SEEN - Up Up Up | Official Music Video",
-      "channel": "SEEN",
-      "thumbnail": "https://i.ytimg.com/vi/-3-GD7brLI4/mqdefault.jpg",
-      "position": 11
-    },
-    {
       "videoId": "PNtiPo1AHik",
       "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
+      "position": 11
+    },
+    {
+      "videoId": "-3-GD7brLI4",
+      "title": "SEEN - Up Up Up | Official Music Video",
+      "channel": "SEEN",
+      "thumbnail": "https://i.ytimg.com/vi/-3-GD7brLI4/mqdefault.jpg",
       "position": 12
     },
     {
@@ -227,17 +227,17 @@
       "position": 30
     },
     {
-      "videoId": "_pH_JZrZ25g",
-      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
-      "channel": "MALIQ & D'Essentials",
-      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 31
-    },
-    {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
+      "position": 31
+    },
+    {
+      "videoId": "_pH_JZrZ25g",
+      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
+      "channel": "MALIQ & D'Essentials",
+      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
       "position": 32
     },
     {
@@ -276,17 +276,17 @@
       "position": 37
     },
     {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
-      "position": 38
-    },
-    {
       "videoId": "81vomvOuNI8",
       "title": "Rendy Pandugo - Seribu Purnama (Official Lyric Video)",
       "channel": "Rendy Pandugo",
       "thumbnail": "https://i.ytimg.com/vi/81vomvOuNI8/mqdefault.jpg",
+      "position": 38
+    },
+    {
+      "videoId": "yFs1UytPgMo",
+      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
+      "channel": "RaissaAnggianiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
       "position": 39
     },
     {
@@ -318,17 +318,17 @@
       "position": 43
     },
     {
-      "videoId": "uLP-M0ZX5cg",
-      "title": "Dominique Adhadiaz - basi. (Official Lyric Video)",
-      "channel": "Dominique Adhadiaz",
-      "thumbnail": "https://i.ytimg.com/vi/uLP-M0ZX5cg/mqdefault.jpg",
-      "position": 44
-    },
-    {
       "videoId": "BcDL8b_mpJs",
       "title": "Francis Karel - Purple Skies (Official Music Video)",
       "channel": "Francis Karel",
       "thumbnail": "https://i.ytimg.com/vi/BcDL8b_mpJs/mqdefault.jpg",
+      "position": 44
+    },
+    {
+      "videoId": "uLP-M0ZX5cg",
+      "title": "Dominique Adhadiaz - basi. (Official Lyric Video)",
+      "channel": "Dominique Adhadiaz",
+      "thumbnail": "https://i.ytimg.com/vi/uLP-M0ZX5cg/mqdefault.jpg",
       "position": 45
     },
     {
