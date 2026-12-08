@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CIjd2dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLAKryHFYRaJ1WK2WoTuW8gnrvNbwQ&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKTQ3dgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLBoQMNnFy8zHSPKOw7MiPkxZ4UFsg&v=1796317235",
   "sourceCount": 75,
-  "updatedAt": "2026-12-07T08:32:53.542997+00:00",
+  "updatedAt": "2026-12-08T02:17:33.242420+00:00",
   "songs": [
     {
       "videoId": "M-Kap_WNKbM",
@@ -199,17 +199,17 @@
       "position": 26
     },
     {
-      "videoId": "4BQGKMrwCGU",
-      "title": "Hatimu Milik Dia",
-      "channel": "Arvian Dwi - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/4BQGKMrwCGU/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "cZcVa76PyOs",
       "title": "Fajar Noor - Salah Apa Aku (Official Album Visualizer)",
       "channel": "Fajar Noor",
       "thumbnail": "https://i.ytimg.com/vi/cZcVa76PyOs/mqdefault.jpg",
+      "position": 27
+    },
+    {
+      "videoId": "4BQGKMrwCGU",
+      "title": "Hatimu Milik Dia",
+      "channel": "Arvian Dwi - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/4BQGKMrwCGU/mqdefault.jpg",
       "position": 28
     },
     {
@@ -276,31 +276,31 @@
       "position": 37
     },
     {
-      "videoId": "3nl2UN2iuLY",
-      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
-      "channel": "Nuca",
-      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
-      "position": 38
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
-      "position": 39
+      "position": 38
     },
     {
-      "videoId": "nbUE35zu2PQ",
-      "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
-      "channel": "Lyodra Official",
-      "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
-      "position": 40
+      "videoId": "3nl2UN2iuLY",
+      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
+      "channel": "Nuca",
+      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 39
     },
     {
       "videoId": "JxHGVivrWNc",
       "title": "no na - the one (Official Music Video)",
       "channel": "no na",
       "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "nbUE35zu2PQ",
+      "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
+      "channel": "Lyodra Official",
+      "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
       "position": 41
     },
     {
