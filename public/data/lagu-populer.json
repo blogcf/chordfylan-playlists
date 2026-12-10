@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CJD85NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLAIoI_M5dJS3FSWr9Q6Fp3Wm_SnKQ&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLSy6NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLCWCOEgnvwyAdinjaABOn1O2hWglg&v=1796317235",
   "sourceCount": 75,
-  "updatedAt": "2026-12-09T11:40:40.121516+00:00",
+  "updatedAt": "2026-12-10T03:18:55.150588+00:00",
   "songs": [
     {
       "videoId": "M-Kap_WNKbM",
@@ -213,31 +213,31 @@
       "position": 28
     },
     {
-      "videoId": "EnNAUCtR4vI",
-      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
-      "channel": "Rizky Febian",
-      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
-      "position": 29
-    },
-    {
       "videoId": "VX6BnfI_E2c",
       "title": "Paul Aro - Biar Kita Jadi Kenangan (Official Video)",
       "channel": "Paul Aro",
       "thumbnail": "https://i.ytimg.com/vi/VX6BnfI_E2c/mqdefault.jpg",
-      "position": 30
+      "position": 29
     },
     {
-      "videoId": "PWX5obVZohk",
-      "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
-      "channel": "Ade Nurulianto",
-      "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
-      "position": 31
+      "videoId": "EnNAUCtR4vI",
+      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
+      "channel": "Rizky Febian",
+      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
+      "position": 30
     },
     {
       "videoId": "Uv5C4lV2f4k",
       "title": "Meiska - Aku Cuma Punya Hati (Official Lyric Visualizer)",
       "channel": "MeiskaVEVO",
       "thumbnail": "https://i.ytimg.com/vi/Uv5C4lV2f4k/mqdefault.jpg",
+      "position": 31
+    },
+    {
+      "videoId": "PWX5obVZohk",
+      "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
+      "channel": "Ade Nurulianto",
+      "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
       "position": 32
     },
     {
@@ -248,17 +248,17 @@
       "position": 33
     },
     {
-      "videoId": "GgpMwVJYkcM",
-      "title": "Salma Salsabil - maha benar (Official Music Video)",
-      "channel": "Salma Salsabil",
-      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
-      "position": 34
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 34
+    },
+    {
+      "videoId": "GgpMwVJYkcM",
+      "title": "Salma Salsabil - maha benar (Official Music Video)",
+      "channel": "Salma Salsabil",
+      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
       "position": 35
     },
     {
@@ -332,24 +332,24 @@
       "position": 45
     },
     {
+      "videoId": "R3N_vMzQpwA",
+      "title": "Andien - Naksir (Official Music Video)",
+      "channel": "Andien",
+      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
+      "position": 46
+    },
+    {
       "videoId": "-lJ9osCpZCM",
       "title": "BCL - Putusin Aja (Official Music Video)",
       "channel": "IT'S ME BCL",
       "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
-      "position": 46
+      "position": 47
     },
     {
       "videoId": "pgctulw9RQc",
       "title": "[MV] Bagai Cinta Pertama - JKT48 Trainee",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/pgctulw9RQc/mqdefault.jpg",
-      "position": 47
-    },
-    {
-      "videoId": "R3N_vMzQpwA",
-      "title": "Andien - Naksir (Official Music Video)",
-      "channel": "Andien",
-      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
       "position": 48
     },
     {
