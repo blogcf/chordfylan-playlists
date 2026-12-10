@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CLSy6NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLDw2Iejx1m79JaODC9G5JHeIanAlw&v=1796317235",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CJzg7NgGir7X7AMICLPAxtgGEAE=&rs=AOn4CLB993dDYByb-VDHOwpabrW7LVx-Jw&v=1796317235",
   "sourceCount": 70,
-  "updatedAt": "2026-12-10T03:18:56.281802+00:00",
+  "updatedAt": "2026-12-10T23:05:37.812073+00:00",
   "songs": [
     {
       "videoId": "WIbU-ThdqEM",
@@ -73,24 +73,24 @@
       "position": 8
     },
     {
+      "videoId": "ZR_5iYHcpX0",
+      "title": "Dua Sejoli",
+      "channel": "Havva - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/ZR_5iYHcpX0/mqdefault.jpg",
+      "position": 9
+    },
+    {
       "videoId": "mnzkjViCWqU",
       "title": "Indische Party - Tak Peduli (Official Lyric Video)",
       "channel": "Indische Party Official",
       "thumbnail": "https://i.ytimg.com/vi/mnzkjViCWqU/mqdefault.jpg",
-      "position": 9
+      "position": 10
     },
     {
       "videoId": "nbYYExi3Utk",
       "title": "Matter Mos & Dere - Senyum Tidurnya (Video Visual)",
       "channel": "Matter Mos",
       "thumbnail": "https://i.ytimg.com/vi/nbYYExi3Utk/mqdefault.jpg",
-      "position": 10
-    },
-    {
-      "videoId": "ZR_5iYHcpX0",
-      "title": "Dua Sejoli",
-      "channel": "Havva - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/ZR_5iYHcpX0/mqdefault.jpg",
       "position": 11
     },
     {
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "0upVFMYgvpE",
-      "title": "Assia Keva - Ibu (Official Lyric Video)",
-      "channel": "Assia Keva",
-      "thumbnail": "https://i.ytimg.com/vi/0upVFMYgvpE/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "Plx71s2QTaQ",
       "title": "Kita Ke Sana (NFT Remix)",
       "channel": "Neo Funk Therapy - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Plx71s2QTaQ/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "0upVFMYgvpE",
+      "title": "Assia Keva - Ibu (Official Lyric Video)",
+      "channel": "Assia Keva",
+      "thumbnail": "https://i.ytimg.com/vi/0upVFMYgvpE/mqdefault.jpg",
       "position": 20
     },
     {
@@ -206,17 +206,17 @@
       "position": 27
     },
     {
-      "videoId": "d176Ll6TaZ0",
-      "title": "The World Today",
-      "channel": "Themilo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
-      "position": 28
-    },
-    {
       "videoId": "WvDrwBBdgho",
       "title": "D’MASIV - Till We’re Old (Official Lyric Video)",
       "channel": "D'MASIV",
       "thumbnail": "https://i.ytimg.com/vi/WvDrwBBdgho/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "d176Ll6TaZ0",
+      "title": "The World Today",
+      "channel": "Themilo - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
       "position": 29
     },
     {
@@ -346,17 +346,17 @@
       "position": 47
     },
     {
-      "videoId": "6l-rPyrRcU4",
-      "title": "Love Radius",
-      "channel": "raindra - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/6l-rPyrRcU4/mqdefault.jpg",
-      "position": 48
-    },
-    {
       "videoId": "s5wKOI9jTN0",
       "title": "Goodbye Everest",
       "channel": "mpq - Topic",
       "thumbnail": "https://i.ytimg.com/vi/s5wKOI9jTN0/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "6l-rPyrRcU4",
+      "title": "Love Radius",
+      "channel": "raindra - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/6l-rPyrRcU4/mqdefault.jpg",
       "position": 49
     }
   ]
