@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CJzg7NgGir7X7AMICNXc69gGEAE=&rs=AOn4CLAruIyAYJ6L4qYMDg55sudTf5VwwA&v=1796927061",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKCp8NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLC0JIFyfaoIxOuCU31cTcJQ0GzD5Q&v=1796979147",
   "sourceCount": 75,
-  "updatedAt": "2026-12-10T23:05:36.620003+00:00",
+  "updatedAt": "2026-12-11T15:22:39.949689+00:00",
   "songs": [
     {
       "videoId": "PWX5obVZohk",
@@ -24,31 +24,31 @@
       "position": 1
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 2
-    },
-    {
       "videoId": "5-svcdENi30",
       "title": "Budi Doremi - Tetap Diriku (Official Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
-      "position": 3
+      "position": 2
     },
     {
       "videoId": "Y9ViGSjfhQw",
       "title": "Aku Yang Lebih Dulu",
       "channel": "Dudy Oris - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 4
+      "position": 3
     },
     {
       "videoId": "Dci97DfDvoo",
       "title": "The Groove - Setahun Kemarin (Official Music Video)",
       "channel": "TheGrooveVEVO",
       "thumbnail": "https://i.ytimg.com/vi/Dci97DfDvoo/mqdefault.jpg",
+      "position": 4
+    },
+    {
+      "videoId": "-lJ9osCpZCM",
+      "title": "BCL - Putusin Aja (Official Music Video)",
+      "channel": "IT'S ME BCL",
+      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
       "position": 5
     },
     {
@@ -283,17 +283,17 @@
       "position": 38
     },
     {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
+      "position": 39
+    },
+    {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
-      "position": 39
-    },
-    {
-      "videoId": "JxHGVivrWNc",
-      "title": "no na - the one (Official Music Video)",
-      "channel": "no na",
-      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
       "position": 40
     },
     {
@@ -304,45 +304,45 @@
       "position": 41
     },
     {
+      "videoId": "JxHGVivrWNc",
+      "title": "no na - the one (Official Music Video)",
+      "channel": "no na",
+      "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
+      "position": 42
+    },
+    {
       "videoId": "m6F9I5Yf6Z0",
       "title": "Anggi Marito - Jarimu (Offical Video)",
       "channel": "Anggi Marito",
       "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
-      "position": 42
+      "position": 43
     },
     {
       "videoId": "XmLbUPr6b2Q",
       "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
       "channel": "MarioGKlauVEVO",
       "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
-      "position": 43
+      "position": 44
     },
     {
       "videoId": "azZTfgTifDY",
       "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
       "channel": "Musica Studios",
       "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
-      "position": 44
+      "position": 45
     },
     {
       "videoId": "R3N_vMzQpwA",
       "title": "Andien - Naksir (Official Music Video)",
       "channel": "Andien",
       "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
-      "position": 45
+      "position": 46
     },
     {
       "videoId": "y2w-ai_jdMs",
       "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
       "channel": "POPS Music Indonesia",
       "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 46
-    },
-    {
-      "videoId": "-lJ9osCpZCM",
-      "title": "BCL - Putusin Aja (Official Music Video)",
-      "channel": "IT'S ME BCL",
-      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
       "position": 47
     },
     {
