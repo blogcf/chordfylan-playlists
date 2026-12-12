@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKCp8NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLC0JIFyfaoIxOuCU31cTcJQ0GzD5Q&v=1796979147",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CJyv9NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLAIeeK-YkYhoqEokOhj3mcRXAJZvw&v=1796979147",
   "sourceCount": 75,
-  "updatedAt": "2026-12-11T15:22:39.949689+00:00",
+  "updatedAt": "2026-12-12T09:45:24.050717+00:00",
   "songs": [
     {
       "videoId": "PWX5obVZohk",
@@ -227,17 +227,17 @@
       "position": 30
     },
     {
-      "videoId": "EnNAUCtR4vI",
-      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
-      "channel": "Rizky Febian",
-      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
-      "position": 31
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 31
+    },
+    {
+      "videoId": "EnNAUCtR4vI",
+      "title": "Rizky Febian - Adu Pandang (Official Music Video)",
+      "channel": "Rizky Febian",
+      "thumbnail": "https://i.ytimg.com/vi/EnNAUCtR4vI/mqdefault.jpg",
       "position": 32
     },
     {
@@ -311,10 +311,10 @@
       "position": 42
     },
     {
-      "videoId": "m6F9I5Yf6Z0",
-      "title": "Anggi Marito - Jarimu (Offical Video)",
-      "channel": "Anggi Marito",
-      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
+      "videoId": "azZTfgTifDY",
+      "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
       "position": 43
     },
     {
@@ -325,10 +325,10 @@
       "position": 44
     },
     {
-      "videoId": "azZTfgTifDY",
-      "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
-      "channel": "Musica Studios",
-      "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
+      "videoId": "m6F9I5Yf6Z0",
+      "title": "Anggi Marito - Jarimu (Offical Video)",
+      "channel": "Anggi Marito",
+      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
       "position": 45
     },
     {

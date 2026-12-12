@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKCp8NgGir7X7AMICO-z7tgGEAE=&rs=AOn4CLAa07EcVuQ1IV40LVeQephED3QS1Q&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CJyv9NgGir7X7AMICO-z7tgGEAE=&rs=AOn4CLD6sozdwwvKrjyosiZGbM6ZeTvTow&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-11T15:22:40.425960+00:00",
+  "updatedAt": "2026-12-12T09:45:24.405179+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -136,17 +136,17 @@
       "position": 17
     },
     {
-      "videoId": "m6F9I5Yf6Z0",
-      "title": "Anggi Marito - Jarimu (Offical Video)",
-      "channel": "Anggi Marito",
-      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
-      "position": 18
-    },
-    {
       "videoId": "XmLbUPr6b2Q",
       "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
       "channel": "MarioGKlauVEVO",
       "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "position": 18
+    },
+    {
+      "videoId": "m6F9I5Yf6Z0",
+      "title": "Anggi Marito - Jarimu (Offical Video)",
+      "channel": "Anggi Marito",
+      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
       "position": 19
     },
     {
@@ -164,17 +164,17 @@
       "position": 21
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 22
-    },
-    {
       "videoId": "-lJ9osCpZCM",
       "title": "BCL - Putusin Aja (Official Music Video)",
       "channel": "IT'S ME BCL",
       "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
+      "position": 22
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 23
     },
     {
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "mc741Bai-UE",
-      "title": "Tanda Cinta",
-      "channel": "Kaleb J - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "vt7XYFl-xds",
       "title": "Eltasya - Merayu Waktu (Official Lyric Video)",
       "channel": "EltasyaVEVO",
       "thumbnail": "https://i.ytimg.com/vi/vt7XYFl-xds/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "mc741Bai-UE",
+      "title": "Tanda Cinta",
+      "channel": "Kaleb J - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
       "position": 26
     },
     {
@@ -234,24 +234,24 @@
       "position": 31
     },
     {
-      "videoId": "FskOzFAE_o0",
-      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
-      "channel": "KELJO",
-      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
-      "position": 32
-    },
-    {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
-      "position": 33
+      "position": 32
     },
     {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 33
+    },
+    {
+      "videoId": "FskOzFAE_o0",
+      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
+      "channel": "KELJO",
+      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
       "position": 34
     },
     {
@@ -290,24 +290,24 @@
       "position": 39
     },
     {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "CFx2zEtKNlQ",
       "title": "Giant Jay Ft. Dewanda Pratama  - Kalau Aku Lebih Darinya (Official Music Video)",
       "channel": "POP ART | On Behalf Of HP MUSIC",
       "thumbnail": "https://i.ytimg.com/vi/CFx2zEtKNlQ/mqdefault.jpg",
-      "position": 41
+      "position": 40
     },
     {
       "videoId": "81vomvOuNI8",
       "title": "Rendy Pandugo - Seribu Purnama (Official Lyric Video)",
       "channel": "Rendy Pandugo",
       "thumbnail": "https://i.ytimg.com/vi/81vomvOuNI8/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "yFs1UytPgMo",
+      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
+      "channel": "RaissaAnggianiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
       "position": 42
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "9_12y4qc_l0",
-      "title": "FAITH & DBATLAYAR - KUPU-KUPU (OFFICIAL LYRIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/9_12y4qc_l0/mqdefault.jpg",
+      "videoId": "mlM8WkPlz6A",
+      "title": "Bagas Ran - Semesta Mengirimmu (Official Lyric Video)",
+      "channel": "Bagas Ran",
+      "thumbnail": "https://i.ytimg.com/vi/mlM8WkPlz6A/mqdefault.jpg",
       "position": 49
     }
   ]
