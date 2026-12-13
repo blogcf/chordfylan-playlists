@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CJyv9NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLAIeeK-YkYhoqEokOhj3mcRXAJZvw&v=1796979147",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKDD-NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLAq7dh4vS-olNhL6In7TBdQhKlKhQ&v=1796979147",
   "sourceCount": 75,
-  "updatedAt": "2026-12-12T09:45:24.050717+00:00",
+  "updatedAt": "2026-12-13T04:40:05.039558+00:00",
   "songs": [
     {
       "videoId": "PWX5obVZohk",
@@ -108,17 +108,17 @@
       "position": 13
     },
     {
-      "videoId": "l_LF62caYYo",
-      "title": "WIJAYA 80, Yovie Widianto - Cinta Sudah Lewat (Official Music Video)",
-      "channel": "WIJAYA 80",
-      "thumbnail": "https://i.ytimg.com/vi/l_LF62caYYo/mqdefault.jpg",
-      "position": 14
-    },
-    {
       "videoId": "Jn-uRyPZaJM",
       "title": "Nabila Taqiyyah - Tak Semudah Hompimpa (Official Music Video)",
       "channel": "Nabila Taqiyyah",
       "thumbnail": "https://i.ytimg.com/vi/Jn-uRyPZaJM/mqdefault.jpg",
+      "position": 14
+    },
+    {
+      "videoId": "l_LF62caYYo",
+      "title": "WIJAYA 80, Yovie Widianto - Cinta Sudah Lewat (Official Music Video)",
+      "channel": "WIJAYA 80",
+      "thumbnail": "https://i.ytimg.com/vi/l_LF62caYYo/mqdefault.jpg",
       "position": 15
     },
     {
@@ -220,17 +220,17 @@
       "position": 29
     },
     {
-      "videoId": "VX6BnfI_E2c",
-      "title": "Paul Aro - Biar Kita Jadi Kenangan (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/VX6BnfI_E2c/mqdefault.jpg",
-      "position": 30
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 30
+    },
+    {
+      "videoId": "VX6BnfI_E2c",
+      "title": "Paul Aro - Biar Kita Jadi Kenangan (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/VX6BnfI_E2c/mqdefault.jpg",
       "position": 31
     },
     {
@@ -297,17 +297,17 @@
       "position": 40
     },
     {
-      "videoId": "nbUE35zu2PQ",
-      "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
-      "channel": "Lyodra Official",
-      "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
-      "position": 41
-    },
-    {
       "videoId": "JxHGVivrWNc",
       "title": "no na - the one (Official Music Video)",
       "channel": "no na",
       "thumbnail": "https://i.ytimg.com/vi/JxHGVivrWNc/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "nbUE35zu2PQ",
+      "title": "Lyodra, Bilal Indrajaya - Bersamamu (Official Video)",
+      "channel": "Lyodra Official",
+      "thumbnail": "https://i.ytimg.com/vi/nbUE35zu2PQ/mqdefault.jpg",
       "position": 42
     },
     {
@@ -318,10 +318,10 @@
       "position": 43
     },
     {
-      "videoId": "XmLbUPr6b2Q",
-      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
-      "channel": "MarioGKlauVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "videoId": "R3N_vMzQpwA",
+      "title": "Andien - Naksir (Official Music Video)",
+      "channel": "Andien",
+      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
       "position": 44
     },
     {
@@ -332,10 +332,10 @@
       "position": 45
     },
     {
-      "videoId": "R3N_vMzQpwA",
-      "title": "Andien - Naksir (Official Music Video)",
-      "channel": "Andien",
-      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
+      "videoId": "XmLbUPr6b2Q",
+      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
+      "channel": "MarioGKlauVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
       "position": 46
     },
     {
