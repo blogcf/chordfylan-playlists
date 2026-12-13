@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKDD-NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLAq7dh4vS-olNhL6In7TBdQhKlKhQ&v=1796979147",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLSo_NgGir7X7AMICMvz7tgGEAE=&rs=AOn4CLCrlRLg5IfrgFN7PPZvs0ryOfc4Sg&v=1796979147",
   "sourceCount": 75,
-  "updatedAt": "2026-12-13T04:40:05.039558+00:00",
+  "updatedAt": "2026-12-13T21:55:25.927521+00:00",
   "songs": [
     {
       "videoId": "PWX5obVZohk",
@@ -213,17 +213,17 @@
       "position": 28
     },
     {
-      "videoId": "4BQGKMrwCGU",
-      "title": "Hatimu Milik Dia",
-      "channel": "Arvian Dwi - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/4BQGKMrwCGU/mqdefault.jpg",
-      "position": 29
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 29
+    },
+    {
+      "videoId": "4BQGKMrwCGU",
+      "title": "Hatimu Milik Dia",
+      "channel": "Arvian Dwi - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/4BQGKMrwCGU/mqdefault.jpg",
       "position": 30
     },
     {
@@ -283,17 +283,17 @@
       "position": 38
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 39
-    },
-    {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 39
+    },
+    {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
       "position": 40
     },
     {
@@ -311,17 +311,17 @@
       "position": 42
     },
     {
-      "videoId": "azZTfgTifDY",
-      "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
-      "channel": "Musica Studios",
-      "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
-      "position": 43
-    },
-    {
       "videoId": "R3N_vMzQpwA",
       "title": "Andien - Naksir (Official Music Video)",
       "channel": "Andien",
       "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
+      "position": 43
+    },
+    {
+      "videoId": "azZTfgTifDY",
+      "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
       "position": 44
     },
     {
