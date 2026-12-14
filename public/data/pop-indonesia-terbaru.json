@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLSo_NgGir7X7AMICO-z7tgGEAE=&rs=AOn4CLBz-9Bl_Nf8qyGJ5tRAaUuaPv8xuQ&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLz4_9gGir7X7AMICO-z7tgGEAE=&rs=AOn4CLD7ylR_bEzlrdTIWuCpWaT6p6noMw&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-13T21:55:26.398980+00:00",
+  "updatedAt": "2026-12-14T14:28:56.167353+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -52,17 +52,17 @@
       "position": 5
     },
     {
-      "videoId": "msXYu_LVeRQ",
-      "title": "SEEN - Karma | Official Music Video",
-      "channel": "SEEN",
-      "thumbnail": "https://i.ytimg.com/vi/msXYu_LVeRQ/mqdefault.jpg",
-      "position": 6
-    },
-    {
       "videoId": "U1BDaJkCRKQ",
       "title": "[MV] Ayo Senyumlah - JKT48",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
+      "position": 6
+    },
+    {
+      "videoId": "msXYu_LVeRQ",
+      "title": "SEEN - Karma | Official Music Video",
+      "channel": "SEEN",
+      "thumbnail": "https://i.ytimg.com/vi/msXYu_LVeRQ/mqdefault.jpg",
       "position": 7
     },
     {
@@ -80,17 +80,17 @@
       "position": 9
     },
     {
-      "videoId": "6Cn_dSi3lAY",
-      "title": "NPD - Terima Kasih Aku (Official Music Video)",
-      "channel": "New Pusat Dunia",
-      "thumbnail": "https://i.ytimg.com/vi/6Cn_dSi3lAY/mqdefault.jpg",
-      "position": 10
-    },
-    {
       "videoId": "PNtiPo1AHik",
       "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
+      "position": 10
+    },
+    {
+      "videoId": "6Cn_dSi3lAY",
+      "title": "NPD - Terima Kasih Aku (Official Music Video)",
+      "channel": "New Pusat Dunia",
+      "thumbnail": "https://i.ytimg.com/vi/6Cn_dSi3lAY/mqdefault.jpg",
       "position": 11
     },
     {
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "XmLbUPr6b2Q",
-      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
-      "channel": "MarioGKlauVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "UYDb8UvAVCc",
       "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "XmLbUPr6b2Q",
+      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
+      "channel": "MarioGKlauVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
       "position": 20
     },
     {
