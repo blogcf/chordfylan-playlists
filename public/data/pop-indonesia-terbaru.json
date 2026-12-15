@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLz4_9gGir7X7AMICO-z7tgGEAE=&rs=AOn4CLD7ylR_bEzlrdTIWuCpWaT6p6noMw&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIyShdkGir7X7AMICO-z7tgGEAE=&rs=AOn4CLCaUPD7ac_Xc_Byh7RITnzFq7Aw_g&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-14T14:28:56.167353+00:00",
+  "updatedAt": "2026-12-15T14:08:43.991966+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -52,17 +52,17 @@
       "position": 5
     },
     {
+      "videoId": "EUG0C05gCkw",
+      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 6
+    },
+    {
       "videoId": "U1BDaJkCRKQ",
       "title": "[MV] Ayo Senyumlah - JKT48",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
-      "position": 6
-    },
-    {
-      "videoId": "msXYu_LVeRQ",
-      "title": "SEEN - Karma | Official Music Video",
-      "channel": "SEEN",
-      "thumbnail": "https://i.ytimg.com/vi/msXYu_LVeRQ/mqdefault.jpg",
       "position": 7
     },
     {
@@ -73,10 +73,10 @@
       "position": 8
     },
     {
-      "videoId": "EUG0C05gCkw",
-      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "videoId": "msXYu_LVeRQ",
+      "title": "SEEN - Karma | Official Music Video",
+      "channel": "SEEN",
+      "thumbnail": "https://i.ytimg.com/vi/msXYu_LVeRQ/mqdefault.jpg",
       "position": 9
     },
     {
@@ -157,17 +157,17 @@
       "position": 20
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 21
-    },
-    {
       "videoId": "y2w-ai_jdMs",
       "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
       "channel": "POPS Music Indonesia",
       "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
+      "position": 21
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 22
     },
     {
@@ -178,17 +178,17 @@
       "position": 23
     },
     {
-      "videoId": "fcrx-rXnezY",
-      "title": "Rimar - Tubin Tulat (Official Music Video)",
-      "channel": "Rimar Official",
-      "thumbnail": "https://i.ytimg.com/vi/fcrx-rXnezY/mqdefault.jpg",
-      "position": 24
-    },
-    {
       "videoId": "mc741Bai-UE",
       "title": "Tanda Cinta",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
+      "position": 24
+    },
+    {
+      "videoId": "fcrx-rXnezY",
+      "title": "Rimar - Tubin Tulat (Official Music Video)",
+      "channel": "Rimar Official",
+      "thumbnail": "https://i.ytimg.com/vi/fcrx-rXnezY/mqdefault.jpg",
       "position": 25
     },
     {
