@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=COCcidkGir7X7AMICLiv7dgGEAE=&rs=AOn4CLAVA1kAzybQ9amy5uFmdf6eGjOtPA&v=1796954040",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKj8i9kGir7X7AMICLiv7dgGEAE=&rs=AOn4CLAuXuHhHcvpgRrGUBcnYdt0CAaWZg&v=1796954040",
   "sourceCount": 65,
-  "updatedAt": "2026-12-16T08:41:34.313927+00:00",
+  "updatedAt": "2026-12-16T21:13:22.704249+00:00",
   "songs": [
     {
       "videoId": "lIfaMSvIkz0",
@@ -122,45 +122,45 @@
       "position": 15
     },
     {
+      "videoId": "PqKWpkmeg1M",
+      "title": "Lafa Pratomo, Isyana Sarasvati, Jason Ranti - Dogs Are Always True (Official Music Video)",
+      "channel": "KithLabo",
+      "thumbnail": "https://i.ytimg.com/vi/PqKWpkmeg1M/mqdefault.jpg",
+      "position": 16
+    },
+    {
       "videoId": "lguML87CwRE",
       "title": "HARRA. - J.A.P (Official Music Video)",
       "channel": "HARRA.",
       "thumbnail": "https://i.ytimg.com/vi/lguML87CwRE/mqdefault.jpg",
-      "position": 16
+      "position": 17
     },
     {
       "videoId": "sOKOpo1t2Kk",
       "title": "Galdive - In Love (Official Lyric Video)",
       "channel": "galdive",
       "thumbnail": "https://i.ytimg.com/vi/sOKOpo1t2Kk/mqdefault.jpg",
-      "position": 17
+      "position": 18
     },
     {
       "videoId": "ZK8dboHDw5Y",
       "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
       "channel": "Mitty Zasia",
       "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
-      "position": 18
+      "position": 19
     },
     {
       "videoId": "Plx71s2QTaQ",
       "title": "Kita Ke Sana (NFT Remix)",
       "channel": "Neo Funk Therapy - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Plx71s2QTaQ/mqdefault.jpg",
-      "position": 19
+      "position": 20
     },
     {
       "videoId": "0upVFMYgvpE",
       "title": "Assia Keva - Ibu (Official Lyric Video)",
       "channel": "Assia Keva",
       "thumbnail": "https://i.ytimg.com/vi/0upVFMYgvpE/mqdefault.jpg",
-      "position": 20
-    },
-    {
-      "videoId": "FcNw3NrAqLk",
-      "title": "Dogs Are Always True",
-      "channel": "Lafa Pratomo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/FcNw3NrAqLk/mqdefault.jpg",
       "position": 21
     },
     {
@@ -199,24 +199,24 @@
       "position": 26
     },
     {
-      "videoId": "LmbcLAlbXWE",
-      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
-      "channel": "Eleanor Whisper",
-      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "JDJFH459ico",
       "title": "Ambivalensi",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JDJFH459ico/mqdefault.jpg",
-      "position": 28
+      "position": 27
     },
     {
       "videoId": "WvDrwBBdgho",
       "title": "D’MASIV - Till We’re Old (Official Lyric Video)",
       "channel": "D'MASIV",
       "thumbnail": "https://i.ytimg.com/vi/WvDrwBBdgho/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "LmbcLAlbXWE",
+      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
+      "channel": "Eleanor Whisper",
+      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
       "position": 29
     },
     {

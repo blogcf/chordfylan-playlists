@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=COCcidkGir7X7AMICO-z7tgGEAE=&rs=AOn4CLCeHDVu_DWpnoipDpG0N0l2l5aZLg&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKj8i9kGir7X7AMICO-z7tgGEAE=&rs=AOn4CLD4xTT4o9oenG_kCfL_Sc6nA7Jyxw&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-16T08:41:33.889708+00:00",
+  "updatedAt": "2026-12-16T21:13:22.278381+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -18,7 +18,7 @@
     },
     {
       "videoId": "5-svcdENi30",
-      "title": "Budi Doremi - Tetap Diriku (Official Visualizer)",
+      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
       "position": 1
@@ -53,7 +53,7 @@
     },
     {
       "videoId": "EUG0C05gCkw",
-      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer)",
+      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
       "position": 6
@@ -115,17 +115,17 @@
       "position": 14
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 15
-    },
-    {
       "videoId": "LKzZissyz68",
       "title": "Apa Kabarmu?",
       "channel": "Alee - Topic",
       "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
+      "position": 15
+    },
+    {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
       "position": 16
     },
     {
@@ -136,31 +136,31 @@
       "position": 17
     },
     {
-      "videoId": "m6F9I5Yf6Z0",
-      "title": "Anggi Marito - Jarimu (Offical Video)",
-      "channel": "Anggi Marito",
-      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
-      "position": 18
-    },
-    {
       "videoId": "UYDb8UvAVCc",
       "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
-      "position": 19
+      "position": 18
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 20
+      "videoId": "m6F9I5Yf6Z0",
+      "title": "Anggi Marito - Jarimu (Offical Video)",
+      "channel": "Anggi Marito",
+      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
+      "position": 19
     },
     {
       "videoId": "XmLbUPr6b2Q",
       "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
       "channel": "MarioGKlauVEVO",
       "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "position": 20
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 21
     },
     {
