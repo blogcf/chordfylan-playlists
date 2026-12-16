@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CIyShdkGir7X7AMICLiv7dgGEAE=&rs=AOn4CLB92FNu6-l9FDb6jCHRSIbLPnmAqA&v=1796954040",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=COCcidkGir7X7AMICLiv7dgGEAE=&rs=AOn4CLAVA1kAzybQ9amy5uFmdf6eGjOtPA&v=1796954040",
   "sourceCount": 65,
-  "updatedAt": "2026-12-15T14:08:44.432842+00:00",
+  "updatedAt": "2026-12-16T08:41:34.313927+00:00",
   "songs": [
     {
       "videoId": "lIfaMSvIkz0",
@@ -171,38 +171,38 @@
       "position": 22
     },
     {
-      "videoId": "UGoXO70bvIo",
-      "title": "Arash Buana - Sea (Official Lyric Video)",
-      "channel": "Arash Buana",
-      "thumbnail": "https://i.ytimg.com/vi/UGoXO70bvIo/mqdefault.jpg",
-      "position": 23
-    },
-    {
       "videoId": "gG410Kiwl5Q",
       "title": "TheOvertunes - Beralih (Official Lyric Video)",
       "channel": "TheOvertunes",
       "thumbnail": "https://i.ytimg.com/vi/gG410Kiwl5Q/mqdefault.jpg",
-      "position": 24
+      "position": 23
     },
     {
-      "videoId": "LmbcLAlbXWE",
-      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
-      "channel": "Eleanor Whisper",
-      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
-      "position": 25
+      "videoId": "UGoXO70bvIo",
+      "title": "Arash Buana - Sea (Official Lyric Video)",
+      "channel": "Arash Buana",
+      "thumbnail": "https://i.ytimg.com/vi/UGoXO70bvIo/mqdefault.jpg",
+      "position": 24
     },
     {
       "videoId": "YixqkYexu2g",
       "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
       "channel": "Barasuara",
       "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
-      "position": 26
+      "position": 25
     },
     {
       "videoId": "S0QJTDBf3SE",
       "title": "permata hatiku",
       "channel": "Daun Jatuh - Topic",
       "thumbnail": "https://i.ytimg.com/vi/S0QJTDBf3SE/mqdefault.jpg",
+      "position": 26
+    },
+    {
+      "videoId": "LmbcLAlbXWE",
+      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
+      "channel": "Eleanor Whisper",
+      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
       "position": 27
     },
     {
@@ -269,17 +269,17 @@
       "position": 36
     },
     {
-      "videoId": "7U6wfc8C3C0",
-      "title": "Drizzly - buram (Official Lyric Video)",
-      "channel": "Drizzly",
-      "thumbnail": "https://i.ytimg.com/vi/7U6wfc8C3C0/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "QYNswITGRa4",
       "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
       "channel": "Zeke and the Popo",
       "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "7U6wfc8C3C0",
+      "title": "Drizzly - buram (Official Lyric Video)",
+      "channel": "Drizzly",
+      "thumbnail": "https://i.ytimg.com/vi/7U6wfc8C3C0/mqdefault.jpg",
       "position": 38
     },
     {
@@ -325,17 +325,17 @@
       "position": 44
     },
     {
-      "videoId": "CJdE3TosBC8",
-      "title": "Ravi Andika - Bulan Biru (Official Lyric Video)",
-      "channel": "Ravi Andika",
-      "thumbnail": "https://i.ytimg.com/vi/CJdE3TosBC8/mqdefault.jpg",
-      "position": 45
-    },
-    {
       "videoId": "E1ShNzjFVEA",
       "title": "More on Mumbles - Setidaknya Kita Selamat (Lyric Video)",
       "channel": "More on Mumbles",
       "thumbnail": "https://i.ytimg.com/vi/E1ShNzjFVEA/mqdefault.jpg",
+      "position": 45
+    },
+    {
+      "videoId": "CJdE3TosBC8",
+      "title": "Ravi Andika - Bulan Biru (Official Lyric Video)",
+      "channel": "Ravi Andika",
+      "thumbnail": "https://i.ytimg.com/vi/CJdE3TosBC8/mqdefault.jpg",
       "position": 46
     },
     {
