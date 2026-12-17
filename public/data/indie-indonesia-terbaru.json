@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKj8i9kGir7X7AMICLiv7dgGEAE=&rs=AOn4CLAuXuHhHcvpgRrGUBcnYdt0CAaWZg&v=1796954040",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CIz3jdkGir7X7AMICLiv7dgGEAE=&rs=AOn4CLBqzEC3hK1KTZO37VbgJn3T1BMShQ&v=1796954040",
   "sourceCount": 65,
-  "updatedAt": "2026-12-16T21:13:22.704249+00:00",
+  "updatedAt": "2026-12-17T06:05:57.527845+00:00",
   "songs": [
     {
       "videoId": "lIfaMSvIkz0",
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "ZK8dboHDw5Y",
-      "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
-      "channel": "Mitty Zasia",
-      "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "Plx71s2QTaQ",
       "title": "Kita Ke Sana (NFT Remix)",
       "channel": "Neo Funk Therapy - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Plx71s2QTaQ/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "ZK8dboHDw5Y",
+      "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
+      "channel": "Mitty Zasia",
+      "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
       "position": 20
     },
     {
@@ -199,24 +199,24 @@
       "position": 26
     },
     {
+      "videoId": "LmbcLAlbXWE",
+      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
+      "channel": "Eleanor Whisper",
+      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
+      "position": 27
+    },
+    {
       "videoId": "JDJFH459ico",
       "title": "Ambivalensi",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JDJFH459ico/mqdefault.jpg",
-      "position": 27
+      "position": 28
     },
     {
       "videoId": "WvDrwBBdgho",
       "title": "D’MASIV - Till We’re Old (Official Lyric Video)",
       "channel": "D'MASIV",
       "thumbnail": "https://i.ytimg.com/vi/WvDrwBBdgho/mqdefault.jpg",
-      "position": 28
-    },
-    {
-      "videoId": "LmbcLAlbXWE",
-      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
-      "channel": "Eleanor Whisper",
-      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
       "position": 29
     },
     {

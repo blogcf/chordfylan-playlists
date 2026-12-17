@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKj8i9kGir7X7AMICO-z7tgGEAE=&rs=AOn4CLD4xTT4o9oenG_kCfL_Sc6nA7Jyxw&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIz3jdkGir7X7AMICO-z7tgGEAE=&rs=AOn4CLAmTYtrxsHV0sR2TtF6VvPHCzPrNQ&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-16T21:13:22.278381+00:00",
+  "updatedAt": "2026-12-17T06:05:57.137433+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -87,31 +87,31 @@
       "position": 10
     },
     {
-      "videoId": "6Cn_dSi3lAY",
-      "title": "NPD - Terima Kasih Aku (Official Music Video)",
-      "channel": "New Pusat Dunia",
-      "thumbnail": "https://i.ytimg.com/vi/6Cn_dSi3lAY/mqdefault.jpg",
-      "position": 11
-    },
-    {
       "videoId": "PWX5obVZohk",
       "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
       "channel": "Ade Nurulianto",
       "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
-      "position": 12
+      "position": 11
     },
     {
-      "videoId": "2BgtEVcRFZE",
-      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
-      "channel": "Fadhilah Intan",
-      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
-      "position": 13
+      "videoId": "6Cn_dSi3lAY",
+      "title": "NPD - Terima Kasih Aku (Official Music Video)",
+      "channel": "New Pusat Dunia",
+      "thumbnail": "https://i.ytimg.com/vi/6Cn_dSi3lAY/mqdefault.jpg",
+      "position": 12
     },
     {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 13
+    },
+    {
+      "videoId": "2BgtEVcRFZE",
+      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
+      "channel": "Fadhilah Intan",
+      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
       "position": 14
     },
     {
@@ -241,17 +241,17 @@
       "position": 32
     },
     {
-      "videoId": "_pH_JZrZ25g",
-      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
-      "channel": "MALIQ & D'Essentials",
-      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 33
-    },
-    {
       "videoId": "DmHeChPunIY",
       "title": "Mawar de Jongh - Oh Semoga | Visualizer",
       "channel": "Trinity Optima Production",
       "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
+      "position": 33
+    },
+    {
+      "videoId": "_pH_JZrZ25g",
+      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
+      "channel": "MALIQ & D'Essentials",
+      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
       "position": 34
     },
     {
