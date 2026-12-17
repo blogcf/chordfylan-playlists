@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIz3jdkGir7X7AMICO-z7tgGEAE=&rs=AOn4CLAmTYtrxsHV0sR2TtF6VvPHCzPrNQ&v=1796970991",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKzFj9kGir7X7AMICO-z7tgGEAE=&rs=AOn4CLDY1Mv97g3jKzBXCor9Juoa23B0Hg&v=1796970991",
   "sourceCount": 80,
-  "updatedAt": "2026-12-17T06:05:57.137433+00:00",
+  "updatedAt": "2026-12-17T13:26:43.846103+00:00",
   "songs": [
     {
       "videoId": "k-1kemq4M4E",
@@ -59,17 +59,17 @@
       "position": 6
     },
     {
-      "videoId": "U1BDaJkCRKQ",
-      "title": "[MV] Ayo Senyumlah - JKT48",
-      "channel": "JKT48",
-      "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
-      "position": 7
-    },
-    {
       "videoId": "9ih-bRUsqeM",
       "title": "Nicole Rossi - Birds Call Your Name - Stars Lyric",
       "channel": "Stars Lyric",
       "thumbnail": "https://i.ytimg.com/vi/9ih-bRUsqeM/mqdefault.jpg",
+      "position": 7
+    },
+    {
+      "videoId": "U1BDaJkCRKQ",
+      "title": "[MV] Ayo Senyumlah - JKT48",
+      "channel": "JKT48",
+      "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
       "position": 8
     },
     {
@@ -101,17 +101,17 @@
       "position": 12
     },
     {
-      "videoId": "3nl2UN2iuLY",
-      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
-      "channel": "Nuca",
-      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
-      "position": 13
-    },
-    {
       "videoId": "2BgtEVcRFZE",
       "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
       "channel": "Fadhilah Intan",
       "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
+      "position": 13
+    },
+    {
+      "videoId": "3nl2UN2iuLY",
+      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
+      "channel": "Nuca",
+      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
       "position": 14
     },
     {
@@ -220,17 +220,17 @@
       "position": 29
     },
     {
-      "videoId": "4FvT2EeArNg",
-      "title": "Yang Pernah Indah",
-      "channel": "Niki Becker - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
-      "position": 30
-    },
-    {
       "videoId": "47ratCNh1Ok",
       "title": "Yuna - Senjata (Official Video)",
       "channel": "Yuna",
       "thumbnail": "https://i.ytimg.com/vi/47ratCNh1Ok/mqdefault.jpg",
+      "position": 30
+    },
+    {
+      "videoId": "4FvT2EeArNg",
+      "title": "Yang Pernah Indah",
+      "channel": "Niki Becker - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
       "position": 31
     },
     {
