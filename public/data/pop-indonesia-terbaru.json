@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CISMk9kGir7X7AMICICiktkGEAE=&rs=AOn4CLDgVDVJktfAHtAX2C6B0XyEbtdKFg&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKTalNkGir7X7AMICICiktkGEAE=&rs=AOn4CLBd2DmBufyXG0nKfoh2Okip6nfgdA&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-18T05:36:46.456317+00:00",
+  "updatedAt": "2026-12-18T12:59:23.851767+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -17,10 +17,10 @@
       "position": 0
     },
     {
-      "videoId": "Rigv5s7fw1M",
-      "title": "Yapping",
-      "channel": "Aviwkila - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Rigv5s7fw1M/mqdefault.jpg",
+      "videoId": "_KDO-aiIeJg",
+      "title": "YAPPING - AVIWKILA (OFFICIAL LYRIC VIDEO)",
+      "channel": "Aviwkila",
+      "thumbnail": "https://i.ytimg.com/vi/_KDO-aiIeJg/mqdefault.jpg",
       "position": 1
     },
     {
@@ -164,17 +164,17 @@
       "position": 21
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 22
-    },
-    {
       "videoId": "XmLbUPr6b2Q",
       "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
       "channel": "MarioGKlauVEVO",
       "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "position": 22
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 23
     },
     {
@@ -199,17 +199,17 @@
       "position": 26
     },
     {
-      "videoId": "f5xohXs7qwY",
-      "title": "Christie - dear pisces girlies... (Official Music Video)",
-      "channel": "Christie",
-      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "fcrx-rXnezY",
       "title": "Rimar - Tubin Tulat (Official Music Video)",
       "channel": "Rimar Official",
       "thumbnail": "https://i.ytimg.com/vi/fcrx-rXnezY/mqdefault.jpg",
+      "position": 27
+    },
+    {
+      "videoId": "f5xohXs7qwY",
+      "title": "Christie - dear pisces girlies... (Official Music Video)",
+      "channel": "Christie",
+      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
       "position": 28
     },
     {
@@ -262,17 +262,17 @@
       "position": 35
     },
     {
-      "videoId": "_pH_JZrZ25g",
-      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
-      "channel": "MALIQ & D'Essentials",
-      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 36
-    },
-    {
       "videoId": "k-1kemq4M4E",
       "title": "Tidak Apa-apa",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
+      "position": 36
+    },
+    {
+      "videoId": "_pH_JZrZ25g",
+      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
+      "channel": "MALIQ & D'Essentials",
+      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
       "position": 37
     },
     {
@@ -290,17 +290,17 @@
       "position": 39
     },
     {
-      "videoId": "FskOzFAE_o0",
-      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
-      "channel": "KELJO",
-      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "FRewI3Mq6MU",
       "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
       "channel": "Emotion Entertainment",
       "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "FskOzFAE_o0",
+      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
+      "channel": "KELJO",
+      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
       "position": 41
     },
     {
