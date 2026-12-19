@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CJzvmdkGir7X7AMICICiktkGEAE=&rs=AOn4CLCIw6X-_P2HG0I2hc3kKah2pVKmrg&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKzsm9kGir7X7AMICICiktkGEAE=&rs=AOn4CLAHtsfKYsSl2b71QkXnolqlds3-TA&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-19T12:29:57.857250+00:00",
+  "updatedAt": "2026-12-19T21:28:25.257085+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -122,31 +122,31 @@
       "position": 15
     },
     {
-      "videoId": "ye-N55HW_E4",
-      "title": "Dunia Boleh Nanti",
-      "channel": "Rio Lahskart - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "_Q7U1ld6qOI",
       "title": "Paul Aro - Wajah Mimpi (Official Video)",
       "channel": "Paul Aro",
       "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 17
+      "position": 16
     },
     {
-      "videoId": "f5xohXs7qwY",
-      "title": "Christie - dear pisces girlies... (Official Music Video)",
-      "channel": "Christie",
-      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
-      "position": 18
+      "videoId": "ye-N55HW_E4",
+      "title": "Dunia Boleh Nanti",
+      "channel": "Rio Lahskart - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
+      "position": 17
     },
     {
       "videoId": "3ZhCLSFwTT8",
       "title": "“Yang Terindah” - Michela Thea Official Music Video ( cipt. Andi Budiawan)",
       "channel": "Michela Thea",
       "thumbnail": "https://i.ytimg.com/vi/3ZhCLSFwTT8/mqdefault.jpg",
+      "position": 18
+    },
+    {
+      "videoId": "f5xohXs7qwY",
+      "title": "Christie - dear pisces girlies... (Official Music Video)",
+      "channel": "Christie",
+      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
       "position": 19
     },
     {
@@ -234,17 +234,17 @@
       "position": 31
     },
     {
-      "videoId": "Y9ViGSjfhQw",
-      "title": "Aku Yang Lebih Dulu",
-      "channel": "Dudy Oris - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 32
-    },
-    {
       "videoId": "DCIlEn1dEpY",
       "title": "ILIR7 - Apakabar Mantan Terindah (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/DCIlEn1dEpY/mqdefault.jpg",
+      "position": 32
+    },
+    {
+      "videoId": "Y9ViGSjfhQw",
+      "title": "Aku Yang Lebih Dulu",
+      "channel": "Dudy Oris - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
       "position": 33
     },
     {
@@ -269,38 +269,38 @@
       "position": 36
     },
     {
-      "videoId": "k-1kemq4M4E",
-      "title": "Tidak Apa-apa",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
-      "position": 38
+      "position": 37
     },
     {
       "videoId": "DmHeChPunIY",
       "title": "Mawar de Jongh - Oh Semoga | Visualizer",
       "channel": "Trinity Optima Production",
       "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
-      "position": 39
+      "position": 38
     },
     {
-      "videoId": "FRewI3Mq6MU",
-      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
-      "channel": "Emotion Entertainment",
-      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
-      "position": 40
+      "videoId": "k-1kemq4M4E",
+      "title": "Tidak Apa-apa",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
+      "position": 39
     },
     {
       "videoId": "FskOzFAE_o0",
       "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "FRewI3Mq6MU",
+      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
+      "channel": "Emotion Entertainment",
+      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
       "position": 41
     },
     {
