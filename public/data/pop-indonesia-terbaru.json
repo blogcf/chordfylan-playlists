@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKyqmNkGir7X7AMICICiktkGEAE=&rs=AOn4CLBdsdVNQe6u9Q7QD_7ZrIUzdsZFgA&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CJzvmdkGir7X7AMICICiktkGEAE=&rs=AOn4CLCIw6X-_P2HG0I2hc3kKah2pVKmrg&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-19T05:26:51.921057+00:00",
+  "updatedAt": "2026-12-19T12:29:57.857250+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -108,17 +108,17 @@
       "position": 13
     },
     {
-      "videoId": "2BgtEVcRFZE",
-      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
-      "channel": "Fadhilah Intan",
-      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
-      "position": 14
-    },
-    {
       "videoId": "LKzZissyz68",
       "title": "Apa Kabarmu?",
       "channel": "Alee - Topic",
       "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
+      "position": 14
+    },
+    {
+      "videoId": "2BgtEVcRFZE",
+      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
+      "channel": "Fadhilah Intan",
+      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
       "position": 15
     },
     {
@@ -262,17 +262,17 @@
       "position": 35
     },
     {
-      "videoId": "k-1kemq4M4E",
-      "title": "Tidak Apa-apa",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 36
-    },
-    {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 36
+    },
+    {
+      "videoId": "k-1kemq4M4E",
+      "title": "Tidak Apa-apa",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
       "position": 37
     },
     {
@@ -290,17 +290,17 @@
       "position": 39
     },
     {
-      "videoId": "FskOzFAE_o0",
-      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
-      "channel": "KELJO",
-      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "FRewI3Mq6MU",
       "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
       "channel": "Emotion Entertainment",
       "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "FskOzFAE_o0",
+      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
+      "channel": "KELJO",
+      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
       "position": 41
     },
     {
