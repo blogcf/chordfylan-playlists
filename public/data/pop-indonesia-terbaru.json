@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIzcltkGir7X7AMICICiktkGEAE=&rs=AOn4CLCF95lrikQsibOUraoPlPBPOeqXkA&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKyqmNkGir7X7AMICICiktkGEAE=&rs=AOn4CLBdsdVNQe6u9Q7QD_7ZrIUzdsZFgA&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-18T22:09:46.422521+00:00",
+  "updatedAt": "2026-12-19T05:26:51.921057+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -45,17 +45,17 @@
       "position": 4
     },
     {
-      "videoId": "7bEXD2NUO0k",
-      "title": "Judika & Tiroy Sihotang - Maukah Kau Menikah Denganku? (Official Music Video)",
-      "channel": "Judika Entertainment ",
-      "thumbnail": "https://i.ytimg.com/vi/7bEXD2NUO0k/mqdefault.jpg",
-      "position": 5
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 5
+    },
+    {
+      "videoId": "7bEXD2NUO0k",
+      "title": "Judika & Tiroy Sihotang - Maukah Kau Menikah Denganku? (Official Music Video)",
+      "channel": "Judika Entertainment ",
+      "thumbnail": "https://i.ytimg.com/vi/7bEXD2NUO0k/mqdefault.jpg",
       "position": 6
     },
     {
