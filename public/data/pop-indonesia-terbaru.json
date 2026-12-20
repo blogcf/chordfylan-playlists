@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CNTIndkGir7X7AMICICiktkGEAE=&rs=AOn4CLB_0vWeCqGAERILj-7LHrTZ9Bjtwg&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CPSWn9kGir7X7AMICICiktkGEAE=&rs=AOn4CLD0thCHGSqhQSPSGk4egr8l1ZGnEQ&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-20T05:16:43.375595+00:00",
+  "updatedAt": "2026-12-20T12:36:18.930624+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -178,17 +178,17 @@
       "position": 23
     },
     {
-      "videoId": "y2w-ai_jdMs",
-      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
-      "channel": "POPS Music Indonesia",
-      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 24
-    },
-    {
       "videoId": "zKT2e-d3J-w",
       "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
       "channel": "HITS Records",
       "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
+      "position": 24
+    },
+    {
+      "videoId": "y2w-ai_jdMs",
+      "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
+      "channel": "POPS Music Indonesia",
+      "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
       "position": 25
     },
     {
@@ -241,17 +241,17 @@
       "position": 32
     },
     {
-      "videoId": "Y9ViGSjfhQw",
-      "title": "Aku Yang Lebih Dulu",
-      "channel": "Dudy Oris - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 33
-    },
-    {
       "videoId": "47ratCNh1Ok",
       "title": "Yuna - Senjata (Official Video)",
       "channel": "Yuna",
       "thumbnail": "https://i.ytimg.com/vi/47ratCNh1Ok/mqdefault.jpg",
+      "position": 33
+    },
+    {
+      "videoId": "Y9ViGSjfhQw",
+      "title": "Aku Yang Lebih Dulu",
+      "channel": "Dudy Oris - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
       "position": 34
     },
     {
