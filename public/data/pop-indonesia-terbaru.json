@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIj8otkGir7X7AMICICiktkGEAE=&rs=AOn4CLAxLTK-kpDnaEjHmqJiWqUGl_wceA&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CPySpdkGir7X7AMICICiktkGEAE=&rs=AOn4CLCZ7rbcojZq1CI3SJbYIELfIU4r3g&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-21T05:53:21.622959+00:00",
+  "updatedAt": "2026-12-21T15:45:45.011067+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -108,17 +108,17 @@
       "position": 13
     },
     {
-      "videoId": "LKzZissyz68",
-      "title": "Apa Kabarmu?",
-      "channel": "Alee - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
-      "position": 14
-    },
-    {
       "videoId": "3nl2UN2iuLY",
       "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
       "channel": "Nuca",
       "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
+      "position": 14
+    },
+    {
+      "videoId": "LKzZissyz68",
+      "title": "Apa Kabarmu?",
+      "channel": "Alee - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
       "position": 15
     },
     {
@@ -255,17 +255,17 @@
       "position": 34
     },
     {
-      "videoId": "_pH_JZrZ25g",
-      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
-      "channel": "MALIQ & D'Essentials",
-      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 35
-    },
-    {
       "videoId": "4FvT2EeArNg",
       "title": "Yang Pernah Indah",
       "channel": "Niki Becker - Topic",
       "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
+      "position": 35
+    },
+    {
+      "videoId": "_pH_JZrZ25g",
+      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
+      "channel": "MALIQ & D'Essentials",
+      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
       "position": 36
     },
     {
@@ -283,17 +283,17 @@
       "position": 38
     },
     {
-      "videoId": "FRewI3Mq6MU",
-      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
-      "channel": "Emotion Entertainment",
-      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
-      "position": 39
-    },
-    {
       "videoId": "k-1kemq4M4E",
       "title": "Tidak Apa-apa",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
+      "position": 39
+    },
+    {
+      "videoId": "FRewI3Mq6MU",
+      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
+      "channel": "Emotion Entertainment",
+      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
       "position": 40
     },
     {
@@ -332,31 +332,31 @@
       "position": 45
     },
     {
+      "videoId": "CFx2zEtKNlQ",
+      "title": "Giant Jay Ft. Dewanda Pratama  - Kalau Aku Lebih Darinya (Official Music Video)",
+      "channel": "POP ART | On Behalf Of HP MUSIC",
+      "thumbnail": "https://i.ytimg.com/vi/CFx2zEtKNlQ/mqdefault.jpg",
+      "position": 46
+    },
+    {
       "videoId": "aCPfrVDJH-A",
       "title": "Forevermore",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
-      "position": 46
+      "position": 47
     },
     {
       "videoId": "81vomvOuNI8",
       "title": "Rendy Pandugo - Seribu Purnama (Official Lyric Video)",
       "channel": "Rendy Pandugo",
       "thumbnail": "https://i.ytimg.com/vi/81vomvOuNI8/mqdefault.jpg",
-      "position": 47
+      "position": 48
     },
     {
       "videoId": "yFs1UytPgMo",
       "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
       "channel": "RaissaAnggianiVEVO",
       "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
-      "position": 48
-    },
-    {
-      "videoId": "FmBlbqgouVc",
-      "title": "Titi DJ, Winky Wiryawan - Gelagat Indah (Official Music Video)",
-      "channel": "TITI DJ",
-      "thumbnail": "https://i.ytimg.com/vi/FmBlbqgouVc/mqdefault.jpg",
       "position": 49
     }
   ]

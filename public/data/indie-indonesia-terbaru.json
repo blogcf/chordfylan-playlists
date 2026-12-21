@@ -5,78 +5,78 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKzFj9kGir7X7AMICLiv7dgGEAE=&rs=AOn4CLA369j-XVPClT8ig7RScMCxZQPb-w&v=1796954040",
-  "sourceCount": 65,
-  "updatedAt": "2026-12-17T13:26:44.462311+00:00",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CPySpdkGir7X7AMICLWqkNkGEAE=&rs=AOn4CLAraj2Cz29jIuwyP1pn8ammPqLfog&v=1797526837",
+  "sourceCount": 60,
+  "updatedAt": "2026-12-21T15:45:45.428529+00:00",
   "songs": [
+    {
+      "videoId": "ieBvF8FJds0",
+      "title": "Inside Out",
+      "channel": "Sourmilk - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/ieBvF8FJds0/mqdefault.jpg",
+      "position": 0
+    },
+    {
+      "videoId": "EWGAGdL7UqI",
+      "title": "Pawsicles  feat. Adha Buyung - heartless (Official Video Lyric)",
+      "channel": "Pawsicles",
+      "thumbnail": "https://i.ytimg.com/vi/EWGAGdL7UqI/mqdefault.jpg",
+      "position": 1
+    },
+    {
+      "videoId": "gtkF2CAmnMY",
+      "title": "Tapi",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/gtkF2CAmnMY/mqdefault.jpg",
+      "position": 2
+    },
+    {
+      "videoId": "9S81hBgU5Dc",
+      "title": "Arash Buana, Keshya Valerie - Kite (Official Lyric Video)",
+      "channel": "Arash Buana",
+      "thumbnail": "https://i.ytimg.com/vi/9S81hBgU5Dc/mqdefault.jpg",
+      "position": 3
+    },
+    {
+      "videoId": "TzmrXocO4UY",
+      "title": "Hanya Sekali",
+      "channel": "Nosstress - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/TzmrXocO4UY/mqdefault.jpg",
+      "position": 4
+    },
     {
       "videoId": "lIfaMSvIkz0",
       "title": "The Best Thing (Alt Version 2026)",
       "channel": "Mocca - Topic",
       "thumbnail": "https://i.ytimg.com/vi/lIfaMSvIkz0/mqdefault.jpg",
-      "position": 0
+      "position": 5
     },
     {
       "videoId": "9ZDsSpF1ht0",
       "title": "The Rain - Sampai Bertemu Lagi (Official Lyric Video)",
       "channel": "The Rain",
       "thumbnail": "https://i.ytimg.com/vi/9ZDsSpF1ht0/mqdefault.jpg",
-      "position": 1
-    },
-    {
-      "videoId": "DDS3MA8kVoE",
-      "title": "Lihatlah Mentari Datang",
-      "channel": "Adrian Yunan - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/DDS3MA8kVoE/mqdefault.jpg",
-      "position": 2
-    },
-    {
-      "videoId": "MDwurBF-vaQ",
-      "title": "Dimas M - Terlanjur Lama",
-      "channel": "Dimas M",
-      "thumbnail": "https://i.ytimg.com/vi/MDwurBF-vaQ/mqdefault.jpg",
-      "position": 3
-    },
-    {
-      "videoId": "6UZwy-gFwa8",
-      "title": "Masih Ada Kamu",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/6UZwy-gFwa8/mqdefault.jpg",
-      "position": 4
-    },
-    {
-      "videoId": "WIbU-ThdqEM",
-      "title": "#1 or Don’t",
-      "channel": "Havva - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/WIbU-ThdqEM/mqdefault.jpg",
-      "position": 5
-    },
-    {
-      "videoId": "GFTpVkRYgO4",
-      "title": "Sampaikan Ke Kawan",
-      "channel": "Lafa Pratomo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/GFTpVkRYgO4/mqdefault.jpg",
       "position": 6
-    },
-    {
-      "videoId": "AsWO0pxArew",
-      "title": "eńau - Titik Jenuh. (Official Lyric Video)",
-      "channel": "Aku eńau",
-      "thumbnail": "https://i.ytimg.com/vi/AsWO0pxArew/mqdefault.jpg",
-      "position": 7
     },
     {
       "videoId": "Yxt8yXTs0ZE",
       "title": "The Lantis - Padu Lara (Official Lyric Video)",
       "channel": "The Lantis",
       "thumbnail": "https://i.ytimg.com/vi/Yxt8yXTs0ZE/mqdefault.jpg",
-      "position": 8
+      "position": 7
     },
     {
       "videoId": "ZFR3EWaC0Ok",
       "title": "Kunto Aji - Apa Kabar? (Official Lyric Video)",
       "channel": "Kunto Aji",
       "thumbnail": "https://i.ytimg.com/vi/ZFR3EWaC0Ok/mqdefault.jpg",
+      "position": 8
+    },
+    {
+      "videoId": "p8kspex4Y6U",
+      "title": "eńau - Ngamen di 13 Titik Jenuh",
+      "channel": "Aku eńau",
+      "thumbnail": "https://i.ytimg.com/vi/p8kspex4Y6U/mqdefault.jpg",
       "position": 9
     },
     {
@@ -94,269 +94,269 @@
       "position": 11
     },
     {
-      "videoId": "mnzkjViCWqU",
-      "title": "Indische Party - Tak Peduli (Official Lyric Video)",
-      "channel": "Indische Party Official",
-      "thumbnail": "https://i.ytimg.com/vi/mnzkjViCWqU/mqdefault.jpg",
-      "position": 12
-    },
-    {
-      "videoId": "GEvKwlfI_gU",
-      "title": "HARRA. - Aneh Tapi Nyata (Official Music Video)",
-      "channel": "HARRA.",
-      "thumbnail": "https://i.ytimg.com/vi/GEvKwlfI_gU/mqdefault.jpg",
-      "position": 13
-    },
-    {
       "videoId": "SzLVyHXSlOA",
       "title": "Dendi Nata - Semoga (Official Lyrics)",
       "channel": "Dendi Nata",
       "thumbnail": "https://i.ytimg.com/vi/SzLVyHXSlOA/mqdefault.jpg",
-      "position": 14
+      "position": 12
+    },
+    {
+      "videoId": "mnzkjViCWqU",
+      "title": "Indische Party - Tak Peduli (Official Lyric Video)",
+      "channel": "Indische Party Official",
+      "thumbnail": "https://i.ytimg.com/vi/mnzkjViCWqU/mqdefault.jpg",
+      "position": 13
     },
     {
       "videoId": "4uM3E6aYT5Q",
       "title": "Bilal Indrajaya - Sah! (Official Lyric Video)",
       "channel": "Bilal Indrajaya",
       "thumbnail": "https://i.ytimg.com/vi/4uM3E6aYT5Q/mqdefault.jpg",
-      "position": 15
+      "position": 14
     },
     {
       "videoId": "PqKWpkmeg1M",
       "title": "Lafa Pratomo, Isyana Sarasvati, Jason Ranti - Dogs Are Always True (Official Music Video)",
       "channel": "KithLabo",
       "thumbnail": "https://i.ytimg.com/vi/PqKWpkmeg1M/mqdefault.jpg",
-      "position": 16
+      "position": 15
     },
     {
       "videoId": "lguML87CwRE",
       "title": "HARRA. - J.A.P (Official Music Video)",
       "channel": "HARRA.",
       "thumbnail": "https://i.ytimg.com/vi/lguML87CwRE/mqdefault.jpg",
+      "position": 16
+    },
+    {
+      "videoId": "iSnkZKsTTls",
+      "title": "Lafa Pratomo, Hindia, Banda Neira - Sampaikan Ke Kawan (Official Lyric Video)",
+      "channel": "KithLabo",
+      "thumbnail": "https://i.ytimg.com/vi/iSnkZKsTTls/mqdefault.jpg",
       "position": 17
-    },
-    {
-      "videoId": "sOKOpo1t2Kk",
-      "title": "Galdive - In Love (Official Lyric Video)",
-      "channel": "galdive",
-      "thumbnail": "https://i.ytimg.com/vi/sOKOpo1t2Kk/mqdefault.jpg",
-      "position": 18
-    },
-    {
-      "videoId": "Plx71s2QTaQ",
-      "title": "Kita Ke Sana (NFT Remix)",
-      "channel": "Neo Funk Therapy - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Plx71s2QTaQ/mqdefault.jpg",
-      "position": 19
     },
     {
       "videoId": "ZK8dboHDw5Y",
       "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
       "channel": "Mitty Zasia",
       "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
-      "position": 20
+      "position": 18
     },
     {
       "videoId": "0upVFMYgvpE",
       "title": "Assia Keva - Ibu (Official Lyric Video)",
       "channel": "Assia Keva",
       "thumbnail": "https://i.ytimg.com/vi/0upVFMYgvpE/mqdefault.jpg",
-      "position": 21
-    },
-    {
-      "videoId": "o8V3h-XWIfU",
-      "title": "Senja di Bulan November",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
-      "position": 22
-    },
-    {
-      "videoId": "gG410Kiwl5Q",
-      "title": "TheOvertunes - Beralih (Official Lyric Video)",
-      "channel": "TheOvertunes",
-      "thumbnail": "https://i.ytimg.com/vi/gG410Kiwl5Q/mqdefault.jpg",
-      "position": 23
+      "position": 19
     },
     {
       "videoId": "UGoXO70bvIo",
       "title": "Arash Buana - Sea (Official Lyric Video)",
       "channel": "Arash Buana",
       "thumbnail": "https://i.ytimg.com/vi/UGoXO70bvIo/mqdefault.jpg",
-      "position": 24
+      "position": 20
+    },
+    {
+      "videoId": "o8V3h-XWIfU",
+      "title": "Senja di Bulan November",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
+      "position": 21
+    },
+    {
+      "videoId": "gG410Kiwl5Q",
+      "title": "TheOvertunes - Beralih (Official Lyric Video)",
+      "channel": "TheOvertunes",
+      "thumbnail": "https://i.ytimg.com/vi/gG410Kiwl5Q/mqdefault.jpg",
+      "position": 22
     },
     {
       "videoId": "YixqkYexu2g",
       "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
       "channel": "Barasuara",
       "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
-      "position": 25
+      "position": 23
     },
     {
       "videoId": "S0QJTDBf3SE",
       "title": "permata hatiku",
       "channel": "Daun Jatuh - Topic",
       "thumbnail": "https://i.ytimg.com/vi/S0QJTDBf3SE/mqdefault.jpg",
-      "position": 26
+      "position": 24
     },
     {
       "videoId": "JDJFH459ico",
       "title": "Ambivalensi",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JDJFH459ico/mqdefault.jpg",
-      "position": 27
+      "position": 25
     },
     {
-      "videoId": "LmbcLAlbXWE",
-      "title": "Eleanor Whisper - Ini Hal Biasa (Official Music Video)",
-      "channel": "Eleanor Whisper",
-      "thumbnail": "https://i.ytimg.com/vi/LmbcLAlbXWE/mqdefault.jpg",
-      "position": 28
-    },
-    {
-      "videoId": "WvDrwBBdgho",
-      "title": "D’MASIV - Till We’re Old (Official Lyric Video)",
-      "channel": "D'MASIV",
-      "thumbnail": "https://i.ytimg.com/vi/WvDrwBBdgho/mqdefault.jpg",
-      "position": 29
+      "videoId": "MDwurBF-vaQ",
+      "title": "Dimas M - Terlanjur Lama",
+      "channel": "Dimas M",
+      "thumbnail": "https://i.ytimg.com/vi/MDwurBF-vaQ/mqdefault.jpg",
+      "position": 26
     },
     {
       "videoId": "d176Ll6TaZ0",
       "title": "The World Today",
       "channel": "Themilo - Topic",
       "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
-      "position": 30
-    },
-    {
-      "videoId": "cCfKi96h0hc",
-      "title": "Matahari",
-      "channel": "Endah N Rhesa - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/cCfKi96h0hc/mqdefault.jpg",
-      "position": 31
-    },
-    {
-      "videoId": "_Vid_V1vNtc",
-      "title": "sadge - heiakim & aiella [Official Music Video]",
-      "channel": "heiakim",
-      "thumbnail": "https://i.ytimg.com/vi/_Vid_V1vNtc/mqdefault.jpg",
-      "position": 32
+      "position": 27
     },
     {
       "videoId": "tDhOxFGjElg",
       "title": "yowha - so mad, so sad (official video)",
       "channel": "yowha",
       "thumbnail": "https://i.ytimg.com/vi/tDhOxFGjElg/mqdefault.jpg",
-      "position": 33
+      "position": 28
     },
     {
-      "videoId": "Z9NGrCfZmR8",
-      "title": "The Midnight Darlings - What If We Met Sooner? (Official Lyric Video)",
-      "channel": "The Midnight Darlings",
-      "thumbnail": "https://i.ytimg.com/vi/Z9NGrCfZmR8/mqdefault.jpg",
-      "position": 34
+      "videoId": "cCfKi96h0hc",
+      "title": "Matahari",
+      "channel": "Endah N Rhesa - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/cCfKi96h0hc/mqdefault.jpg",
+      "position": 29
+    },
+    {
+      "videoId": "zMEO60WwY8I",
+      "title": "Ini Hal Biasa",
+      "channel": "Eleanor Whisper - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/zMEO60WwY8I/mqdefault.jpg",
+      "position": 30
+    },
+    {
+      "videoId": "zaqIjFOSuh8",
+      "title": "THE BRANDALS feat. SUKATANI - JARI KASAR (Official Music Video)",
+      "channel": "The Brandals",
+      "thumbnail": "https://i.ytimg.com/vi/zaqIjFOSuh8/mqdefault.jpg",
+      "position": 31
     },
     {
       "videoId": "sUHH6kucs7E",
       "title": "Ninety Horsepower - Jangan Mati Hari Ini (Official Music Video)",
       "channel": "Ninety Horsepower Official",
       "thumbnail": "https://i.ytimg.com/vi/sUHH6kucs7E/mqdefault.jpg",
-      "position": 35
-    },
-    {
-      "videoId": "QYNswITGRa4",
-      "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
-      "channel": "Zeke and the Popo",
-      "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
-      "position": 36
+      "position": 32
     },
     {
       "videoId": "7U6wfc8C3C0",
       "title": "Drizzly - buram (Official Lyric Video)",
       "channel": "Drizzly",
       "thumbnail": "https://i.ytimg.com/vi/7U6wfc8C3C0/mqdefault.jpg",
-      "position": 37
+      "position": 33
     },
     {
       "videoId": "5uwQ0tSexrM",
       "title": "Semasa",
       "channel": "Rio Clappy - Topic",
       "thumbnail": "https://i.ytimg.com/vi/5uwQ0tSexrM/mqdefault.jpg",
-      "position": 38
+      "position": 34
     },
     {
-      "videoId": "9aOhAuYCQ1Y",
-      "title": "ttturbo - Jangan Ganggu Hari Ini (Official Music Video)",
-      "channel": "ttturbo",
-      "thumbnail": "https://i.ytimg.com/vi/9aOhAuYCQ1Y/mqdefault.jpg",
-      "position": 39
+      "videoId": "QYNswITGRa4",
+      "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
+      "channel": "Zeke and the Popo",
+      "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
+      "position": 35
     },
     {
       "videoId": "n_Fk82dFs_o",
       "title": "Navicula - Rumah",
       "channel": "Navicula Music",
       "thumbnail": "https://i.ytimg.com/vi/n_Fk82dFs_o/mqdefault.jpg",
-      "position": 40
-    },
-    {
-      "videoId": "o-ePFlAgdyc",
-      "title": "Arah Pulang - Kemarau dan Sang Penghujan | Official Lyric Video",
-      "channel": "Aquarius Musikindo",
-      "thumbnail": "https://i.ytimg.com/vi/o-ePFlAgdyc/mqdefault.jpg",
-      "position": 41
+      "position": 36
     },
     {
       "videoId": "G4KkkWSC3iQ",
       "title": "East & West",
       "channel": "mpq - Topic",
       "thumbnail": "https://i.ytimg.com/vi/G4KkkWSC3iQ/mqdefault.jpg",
-      "position": 42
+      "position": 37
     },
     {
-      "videoId": "s5wKOI9jTN0",
-      "title": "Goodbye Everest",
-      "channel": "mpq - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/s5wKOI9jTN0/mqdefault.jpg",
-      "position": 43
-    },
-    {
-      "videoId": "E1ShNzjFVEA",
-      "title": "More on Mumbles - Setidaknya Kita Selamat (Lyric Video)",
-      "channel": "More on Mumbles",
-      "thumbnail": "https://i.ytimg.com/vi/E1ShNzjFVEA/mqdefault.jpg",
-      "position": 44
+      "videoId": "o-ePFlAgdyc",
+      "title": "Arah Pulang - Kemarau dan Sang Penghujan | Official Lyric Video",
+      "channel": "Aquarius Musikindo",
+      "thumbnail": "https://i.ytimg.com/vi/o-ePFlAgdyc/mqdefault.jpg",
+      "position": 38
     },
     {
       "videoId": "CJdE3TosBC8",
       "title": "Ravi Andika - Bulan Biru (Official Lyric Video)",
       "channel": "Ravi Andika",
       "thumbnail": "https://i.ytimg.com/vi/CJdE3TosBC8/mqdefault.jpg",
-      "position": 45
-    },
-    {
-      "videoId": "6l-rPyrRcU4",
-      "title": "Love Radius",
-      "channel": "raindra - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/6l-rPyrRcU4/mqdefault.jpg",
-      "position": 46
+      "position": 39
     },
     {
       "videoId": "sXUe22wn3wE",
       "title": "Safe Around You",
       "channel": "Blind Phase - Topic",
       "thumbnail": "https://i.ytimg.com/vi/sXUe22wn3wE/mqdefault.jpg",
-      "position": 47
+      "position": 40
+    },
+    {
+      "videoId": "6l-rPyrRcU4",
+      "title": "Love Radius",
+      "channel": "raindra - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/6l-rPyrRcU4/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "OZyx4drNwAM",
+      "title": "HAVVA - #1 or Don't (OFFICIAL LYRIC VIDEO)",
+      "channel": "HAVVA",
+      "thumbnail": "https://i.ytimg.com/vi/OZyx4drNwAM/mqdefault.jpg",
+      "position": 42
     },
     {
       "videoId": "r0j_G3Rtwbs",
       "title": "Rengkah",
       "channel": "Deep Ocean - Topic",
       "thumbnail": "https://i.ytimg.com/vi/r0j_G3Rtwbs/mqdefault.jpg",
-      "position": 48
+      "position": 43
     },
     {
       "videoId": "Zase_nSwO68",
       "title": "Natania Karin - Pemberani (Official Lyric Video)",
       "channel": "natania karin",
       "thumbnail": "https://i.ytimg.com/vi/Zase_nSwO68/mqdefault.jpg",
+      "position": 44
+    },
+    {
+      "videoId": "uQbSjS8A_O8",
+      "title": "TANDA TANYA - Official Video",
+      "channel": "Manusia Aksara",
+      "thumbnail": "https://i.ytimg.com/vi/uQbSjS8A_O8/mqdefault.jpg",
+      "position": 45
+    },
+    {
+      "videoId": "H4NQkmY0tnE",
+      "title": "dahmamlum?",
+      "channel": "remi - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/H4NQkmY0tnE/mqdefault.jpg",
+      "position": 46
+    },
+    {
+      "videoId": "Fxbvui3W7yo",
+      "title": "15. Tenang (with Matter Mos) - RIMALDI | 888 DREAMALDI FM",
+      "channel": "RIMALDI",
+      "thumbnail": "https://i.ytimg.com/vi/Fxbvui3W7yo/mqdefault.jpg",
+      "position": 47
+    },
+    {
+      "videoId": "l6qt8Wsu9iA",
+      "title": "Dhira Bongs - Ketahuan Sedunia (Official Music Video)",
+      "channel": "Dhira Bongs",
+      "thumbnail": "https://i.ytimg.com/vi/l6qt8Wsu9iA/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "6UZwy-gFwa8",
+      "title": "Masih Ada Kamu",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/6UZwy-gFwa8/mqdefault.jpg",
       "position": 49
     }
   ]
