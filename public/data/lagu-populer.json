@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CNyYodkGir7X7AMICNaiktkGEAE=&rs=AOn4CLBCqtTwh6n6vB0yZCPkSHrknjpyLA&v=1797558614",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CIj8otkGir7X7AMICNaiktkGEAE=&rs=AOn4CLC1kD1zecOeKOS-E_feqG0UeuGPnA&v=1797558614",
   "sourceCount": 75,
-  "updatedAt": "2026-12-20T21:45:17.548498+00:00",
+  "updatedAt": "2026-12-21T05:53:21.294755+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -150,17 +150,17 @@
       "position": 19
     },
     {
-      "videoId": "XAl6rZepmDg",
-      "title": "no na - star (Official Music Video)",
-      "channel": "no na",
-      "thumbnail": "https://i.ytimg.com/vi/XAl6rZepmDg/mqdefault.jpg",
-      "position": 20
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 20
+    },
+    {
+      "videoId": "XAl6rZepmDg",
+      "title": "no na - star (Official Music Video)",
+      "channel": "no na",
+      "thumbnail": "https://i.ytimg.com/vi/XAl6rZepmDg/mqdefault.jpg",
       "position": 21
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "XmLbUPr6b2Q",
-      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
-      "channel": "MarioGKlauVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "videoId": "2x_EYv5H68o",
+      "title": "Stevan Pasaribu - Beri Aku Kesempatan (Official Music Video)",
+      "channel": "Stevan Pasaribu Musica Official",
+      "thumbnail": "https://i.ytimg.com/vi/2x_EYv5H68o/mqdefault.jpg",
       "position": 49
     }
   ]
