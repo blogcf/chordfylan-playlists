@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CPySpdkGir7X7AMICNaiktkGEAE=&rs=AOn4CLDi7UdzGnHo21sO3dfc3SAut4VsDg&v=1797558614",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CIyQp9kGir7X7AMICNaiktkGEAE=&rs=AOn4CLBVRdaf3cTW9p6xAB5ZiJcPVlnmoQ&v=1797558614",
   "sourceCount": 75,
-  "updatedAt": "2026-12-21T15:45:44.609701+00:00",
+  "updatedAt": "2026-12-22T00:47:38.207650+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -339,17 +339,17 @@
       "position": 46
     },
     {
-      "videoId": "m6F9I5Yf6Z0",
-      "title": "Anggi Marito - Jarimu (Offical Video)",
-      "channel": "Anggi Marito",
-      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
-      "position": 47
-    },
-    {
       "videoId": "9rIvtjjbF18",
       "title": "Vanessa Zee, Rony Parulian - Takkan Terulang (Official Video)",
       "channel": "Vanessa Zee",
       "thumbnail": "https://i.ytimg.com/vi/9rIvtjjbF18/mqdefault.jpg",
+      "position": 47
+    },
+    {
+      "videoId": "m6F9I5Yf6Z0",
+      "title": "Anggi Marito - Jarimu (Offical Video)",
+      "channel": "Anggi Marito",
+      "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
       "position": 48
     },
     {

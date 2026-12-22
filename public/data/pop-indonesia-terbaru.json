@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CPySpdkGir7X7AMICICiktkGEAE=&rs=AOn4CLCZ7rbcojZq1CI3SJbYIELfIU4r3g&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIyQp9kGir7X7AMICICiktkGEAE=&rs=AOn4CLCobi3ajZFxryvjGTFN4dPy0oOq2Q&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-21T15:45:45.011067+00:00",
+  "updatedAt": "2026-12-22T00:47:38.491902+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -80,45 +80,45 @@
       "position": 9
     },
     {
+      "videoId": "f5xohXs7qwY",
+      "title": "Christie - dear pisces girlies... (Official Music Video)",
+      "channel": "Christie",
+      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
+      "position": 10
+    },
+    {
       "videoId": "PNtiPo1AHik",
       "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
-      "position": 10
+      "position": 11
     },
     {
       "videoId": "PWX5obVZohk",
       "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
       "channel": "Ade Nurulianto",
       "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
-      "position": 11
+      "position": 12
     },
     {
       "videoId": "6Cn_dSi3lAY",
       "title": "NPD - Terima Kasih Aku (Official Music Video)",
       "channel": "New Pusat Dunia",
       "thumbnail": "https://i.ytimg.com/vi/6Cn_dSi3lAY/mqdefault.jpg",
-      "position": 12
-    },
-    {
-      "videoId": "f5xohXs7qwY",
-      "title": "Christie - dear pisces girlies... (Official Music Video)",
-      "channel": "Christie",
-      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
       "position": 13
-    },
-    {
-      "videoId": "3nl2UN2iuLY",
-      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
-      "channel": "Nuca",
-      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
-      "position": 14
     },
     {
       "videoId": "LKzZissyz68",
       "title": "Apa Kabarmu?",
       "channel": "Alee - Topic",
       "thumbnail": "https://i.ytimg.com/vi/LKzZissyz68/mqdefault.jpg",
+      "position": 14
+    },
+    {
+      "videoId": "3nl2UN2iuLY",
+      "title": "NUCA - MERIAH SELAMANYA (OFFICIAL LYRIC VIDEO)",
+      "channel": "Nuca",
+      "thumbnail": "https://i.ytimg.com/vi/3nl2UN2iuLY/mqdefault.jpg",
       "position": 15
     },
     {
@@ -129,17 +129,17 @@
       "position": 16
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 17
-    },
-    {
       "videoId": "3ZhCLSFwTT8",
       "title": "“Yang Terindah” - Michela Thea Official Music Video ( cipt. Andi Budiawan)",
       "channel": "Michela Thea",
       "thumbnail": "https://i.ytimg.com/vi/3ZhCLSFwTT8/mqdefault.jpg",
+      "position": 17
+    },
+    {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
       "position": 18
     },
     {
@@ -192,31 +192,31 @@
       "position": 25
     },
     {
-      "videoId": "-lJ9osCpZCM",
-      "title": "BCL - Putusin Aja (Official Music Video)",
-      "channel": "IT'S ME BCL",
-      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
-      "position": 26
-    },
-    {
       "videoId": "mc741Bai-UE",
       "title": "Tanda Cinta",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
-      "position": 27
+      "position": 26
     },
     {
-      "videoId": "fcrx-rXnezY",
-      "title": "Rimar - Tubin Tulat (Official Music Video)",
-      "channel": "Rimar Official",
-      "thumbnail": "https://i.ytimg.com/vi/fcrx-rXnezY/mqdefault.jpg",
-      "position": 28
+      "videoId": "-lJ9osCpZCM",
+      "title": "BCL - Putusin Aja (Official Music Video)",
+      "channel": "IT'S ME BCL",
+      "thumbnail": "https://i.ytimg.com/vi/-lJ9osCpZCM/mqdefault.jpg",
+      "position": 27
     },
     {
       "videoId": "uzV-aToTmMc",
       "title": "Lyodra - Pintu Hati (Official Video)",
       "channel": "Lyodra Official",
       "thumbnail": "https://i.ytimg.com/vi/uzV-aToTmMc/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "fcrx-rXnezY",
+      "title": "Rimar - Tubin Tulat (Official Music Video)",
+      "channel": "Rimar Official",
+      "thumbnail": "https://i.ytimg.com/vi/fcrx-rXnezY/mqdefault.jpg",
       "position": 29
     },
     {
@@ -283,24 +283,24 @@
       "position": 38
     },
     {
-      "videoId": "k-1kemq4M4E",
-      "title": "Tidak Apa-apa",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 39
-    },
-    {
       "videoId": "FRewI3Mq6MU",
       "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
       "channel": "Emotion Entertainment",
       "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
-      "position": 40
+      "position": 39
     },
     {
       "videoId": "FskOzFAE_o0",
       "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "k-1kemq4M4E",
+      "title": "Tidak Apa-apa",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
       "position": 41
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
+      "videoId": "FmBlbqgouVc",
+      "title": "Titi DJ, Winky Wiryawan - Gelagat Indah (Official Music Video)",
+      "channel": "TITI DJ",
+      "thumbnail": "https://i.ytimg.com/vi/FmBlbqgouVc/mqdefault.jpg",
       "position": 49
     }
   ]
