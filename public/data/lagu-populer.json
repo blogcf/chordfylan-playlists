@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CIyQp9kGir7X7AMICNaiktkGEAE=&rs=AOn4CLBVRdaf3cTW9p6xAB5ZiJcPVlnmoQ&v=1797558614",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COSLqtkGir7X7AMICNaiktkGEAE=&rs=AOn4CLBqjvlUm55IaqVD1LDm0CRu6WBesg&v=1797558614",
   "sourceCount": 75,
-  "updatedAt": "2026-12-22T00:47:38.207650+00:00",
+  "updatedAt": "2026-12-22T14:19:52.667871+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -136,24 +136,24 @@
       "position": 17
     },
     {
+      "videoId": "EUG0C05gCkw",
+      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 18
+    },
+    {
       "videoId": "tSA-rz_bsSg",
       "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
       "channel": "Piche Kota",
       "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
-      "position": 18
+      "position": 19
     },
     {
       "videoId": "n0sxFjzZLIw",
       "title": "SPONTAN ( tanpa ) UHUY! – DEABDIL ( Official Performance ) | Alah Alah ... Kok Bisa Ya",
       "channel": "DÉABDIL",
       "thumbnail": "https://i.ytimg.com/vi/n0sxFjzZLIw/mqdefault.jpg",
-      "position": 19
-    },
-    {
-      "videoId": "EUG0C05gCkw",
-      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
       "position": 20
     },
     {
@@ -199,17 +199,17 @@
       "position": 26
     },
     {
-      "videoId": "cZcVa76PyOs",
-      "title": "Fajar Noor - Salah Apa Aku (Official Album Visualizer)",
-      "channel": "Fajar Noor",
-      "thumbnail": "https://i.ytimg.com/vi/cZcVa76PyOs/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "VH8FsN-OI0k",
       "title": "Rony Parulian - Wals Akhir Zaman (Official Music Video)",
       "channel": "Rony Parulian",
       "thumbnail": "https://i.ytimg.com/vi/VH8FsN-OI0k/mqdefault.jpg",
+      "position": 27
+    },
+    {
+      "videoId": "cZcVa76PyOs",
+      "title": "Fajar Noor - Salah Apa Aku (Official Album Visualizer)",
+      "channel": "Fajar Noor",
+      "thumbnail": "https://i.ytimg.com/vi/cZcVa76PyOs/mqdefault.jpg",
       "position": 28
     },
     {
