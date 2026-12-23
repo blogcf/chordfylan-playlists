@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=COCnr9kGir7X7AMICLWqkNkGEAE=&rs=AOn4CLDWwmdjIlbt8KKF0wuMGzUVH_73LQ&v=1797526837",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CMipsdkGir7X7AMICLWqkNkGEAE=&rs=AOn4CLCWaYK6sm3dcEv_OgWkUHQw3gY-0w&v=1797526837",
   "sourceCount": 60,
-  "updatedAt": "2026-12-23T14:00:35.931663+00:00",
+  "updatedAt": "2026-12-23T23:12:55.830489+00:00",
   "songs": [
     {
       "videoId": "ieBvF8FJds0",
@@ -122,17 +122,17 @@
       "position": 15
     },
     {
-      "videoId": "iSnkZKsTTls",
-      "title": "Lafa Pratomo, Hindia, Banda Neira - Sampaikan Ke Kawan (Official Lyric Video)",
-      "channel": "KithLabo",
-      "thumbnail": "https://i.ytimg.com/vi/iSnkZKsTTls/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "lguML87CwRE",
       "title": "HARRA. - J.A.P (Official Music Video)",
       "channel": "HARRA.",
       "thumbnail": "https://i.ytimg.com/vi/lguML87CwRE/mqdefault.jpg",
+      "position": 16
+    },
+    {
+      "videoId": "iSnkZKsTTls",
+      "title": "Lafa Pratomo, Hindia, Banda Neira - Sampaikan Ke Kawan (Official Lyric Video)",
+      "channel": "KithLabo",
+      "thumbnail": "https://i.ytimg.com/vi/iSnkZKsTTls/mqdefault.jpg",
       "position": 17
     },
     {
@@ -171,17 +171,17 @@
       "position": 22
     },
     {
-      "videoId": "o8V3h-XWIfU",
-      "title": "Senja di Bulan November",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
-      "position": 23
-    },
-    {
       "videoId": "YixqkYexu2g",
       "title": "Barasuara - Api & Mimpi (Official Lyric Video) - Original Soundtrack GJLS: Berapi-Api",
       "channel": "Barasuara",
       "thumbnail": "https://i.ytimg.com/vi/YixqkYexu2g/mqdefault.jpg",
+      "position": 23
+    },
+    {
+      "videoId": "o8V3h-XWIfU",
+      "title": "Senja di Bulan November",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/o8V3h-XWIfU/mqdefault.jpg",
       "position": 24
     },
     {

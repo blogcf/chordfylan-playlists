@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=COCnr9kGir7X7AMICICiktkGEAE=&rs=AOn4CLCRcpXqN7ieUUtGV3A4Z38m8Z6oeQ&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CMipsdkGir7X7AMICICiktkGEAE=&rs=AOn4CLBcGEupsxpO5YXxV-Wj3fRXdYMzeQ&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-23T14:00:35.529564+00:00",
+  "updatedAt": "2026-12-23T23:12:55.301537+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -87,17 +87,17 @@
       "position": 10
     },
     {
-      "videoId": "PNtiPo1AHik",
-      "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
-      "channel": "ascadamusik",
-      "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
-      "position": 11
-    },
-    {
       "videoId": "PWX5obVZohk",
       "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
       "channel": "Ade Nurulianto",
       "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
+      "position": 11
+    },
+    {
+      "videoId": "PNtiPo1AHik",
+      "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
+      "channel": "ascadamusik",
+      "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
       "position": 12
     },
     {
@@ -136,24 +136,24 @@
       "position": 17
     },
     {
+      "videoId": "5-svcdENi30",
+      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
+      "position": 18
+    },
+    {
       "videoId": "_Q7U1ld6qOI",
       "title": "Paul Aro - Wajah Mimpi (Official Video)",
       "channel": "Paul Aro",
       "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 18
+      "position": 19
     },
     {
       "videoId": "ye-N55HW_E4",
       "title": "Dunia Boleh Nanti",
       "channel": "Rio Lahskart - Topic",
       "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
-      "position": 19
-    },
-    {
-      "videoId": "5-svcdENi30",
-      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
       "position": 20
     },
     {
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "mc741Bai-UE",
       "title": "Tanda Cinta",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 26
     },
     {
@@ -255,17 +255,17 @@
       "position": 34
     },
     {
-      "videoId": "Y9ViGSjfhQw",
-      "title": "Aku Yang Lebih Dulu",
-      "channel": "Dudy Oris - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 35
-    },
-    {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 35
+    },
+    {
+      "videoId": "Y9ViGSjfhQw",
+      "title": "Aku Yang Lebih Dulu",
+      "channel": "Dudy Oris - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
       "position": 36
     },
     {
