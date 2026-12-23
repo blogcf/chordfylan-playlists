@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CPSIrNkGir7X7AMICNaiktkGEAE=&rs=AOn4CLCtpCSAz6WoKWj1HHVN3PkSMuK5vw&v=1797558614",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLjLrdkGir7X7AMICNaiktkGEAE=&rs=AOn4CLBcdDNSN0f2L_J6nkDTMmIKb6a-jw&v=1797558614",
   "sourceCount": 75,
-  "updatedAt": "2026-12-22T23:17:49.433628+00:00",
+  "updatedAt": "2026-12-23T06:14:39.834237+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -129,17 +129,17 @@
       "position": 16
     },
     {
-      "videoId": "IMtdWKwFlv0",
-      "title": "Tiara Andini - Tulang dan Nadi (Official Visualizer)",
-      "channel": "Tiara Andini",
-      "thumbnail": "https://i.ytimg.com/vi/IMtdWKwFlv0/mqdefault.jpg",
-      "position": 17
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 17
+    },
+    {
+      "videoId": "IMtdWKwFlv0",
+      "title": "Tiara Andini - Tulang dan Nadi (Official Visualizer)",
+      "channel": "Tiara Andini",
+      "thumbnail": "https://i.ytimg.com/vi/IMtdWKwFlv0/mqdefault.jpg",
       "position": 18
     },
     {
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "g3ZWhi29QFI",
-      "title": "Juicy Luicy - Gurun Hujan (Official Lyric Video)",
-      "channel": "Emotion Entertainment",
-      "thumbnail": "https://i.ytimg.com/vi/g3ZWhi29QFI/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "emtRD5CGOts",
       "title": "Ungu - Utara - Selatan | Official Music Video",
       "channel": "Trinity Optima Production",
       "thumbnail": "https://i.ytimg.com/vi/emtRD5CGOts/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "g3ZWhi29QFI",
+      "title": "Juicy Luicy - Gurun Hujan (Official Lyric Video)",
+      "channel": "Emotion Entertainment",
+      "thumbnail": "https://i.ytimg.com/vi/g3ZWhi29QFI/mqdefault.jpg",
       "position": 26
     },
     {
