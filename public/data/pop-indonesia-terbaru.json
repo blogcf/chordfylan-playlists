@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLjLrdkGir7X7AMICICiktkGEAE=&rs=AOn4CLCDoWDyVlUufeIB_HSmyZLEMBLwxQ&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=COCnr9kGir7X7AMICICiktkGEAE=&rs=AOn4CLCRcpXqN7ieUUtGV3A4Z38m8Z6oeQ&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-23T06:14:40.303065+00:00",
+  "updatedAt": "2026-12-23T14:00:35.529564+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -80,24 +80,24 @@
       "position": 9
     },
     {
+      "videoId": "f5xohXs7qwY",
+      "title": "Christie - dear pisces girlies... (Official Music Video)",
+      "channel": "Christie",
+      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
+      "position": 10
+    },
+    {
       "videoId": "PNtiPo1AHik",
       "title": "Dadali - Jangan Pisahkan Aku Dan Dia (Official Music Video)",
       "channel": "ascadamusik",
       "thumbnail": "https://i.ytimg.com/vi/PNtiPo1AHik/mqdefault.jpg",
-      "position": 10
+      "position": 11
     },
     {
       "videoId": "PWX5obVZohk",
       "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
       "channel": "Ade Nurulianto",
       "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
-      "position": 11
-    },
-    {
-      "videoId": "f5xohXs7qwY",
-      "title": "Christie - dear pisces girlies... (Official Music Video)",
-      "channel": "Christie",
-      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
       "position": 12
     },
     {
@@ -248,24 +248,24 @@
       "position": 33
     },
     {
+      "videoId": "DmHeChPunIY",
+      "title": "Mawar de Jongh - Oh Semoga | Visualizer",
+      "channel": "Trinity Optima Production",
+      "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
+      "position": 34
+    },
+    {
       "videoId": "Y9ViGSjfhQw",
       "title": "Aku Yang Lebih Dulu",
       "channel": "Dudy Oris - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 34
+      "position": 35
     },
     {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 35
-    },
-    {
-      "videoId": "DmHeChPunIY",
-      "title": "Mawar de Jongh - Oh Semoga | Visualizer",
-      "channel": "Trinity Optima Production",
-      "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
       "position": 36
     },
     {
@@ -290,17 +290,17 @@
       "position": 39
     },
     {
-      "videoId": "FskOzFAE_o0",
-      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
-      "channel": "KELJO",
-      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
-      "position": 40
-    },
-    {
       "videoId": "Z4YYizJ-ojI",
       "title": "FABIO ASHER - APA? APA? APA? (OFFICIAL MUSIC VIDEO)",
       "channel": "Fabio Asher",
       "thumbnail": "https://i.ytimg.com/vi/Z4YYizJ-ojI/mqdefault.jpg",
+      "position": 40
+    },
+    {
+      "videoId": "FskOzFAE_o0",
+      "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
+      "channel": "KELJO",
+      "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
       "position": 41
     },
     {

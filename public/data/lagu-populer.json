@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLjLrdkGir7X7AMICNaiktkGEAE=&rs=AOn4CLBcdDNSN0f2L_J6nkDTMmIKb6a-jw&v=1797558614",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COCnr9kGir7X7AMICNaiktkGEAE=&rs=AOn4CLAk3txXQq6LSP-U6Y7K5e4L4hE_Mg&v=1797558614",
   "sourceCount": 75,
-  "updatedAt": "2026-12-23T06:14:39.834237+00:00",
+  "updatedAt": "2026-12-23T14:00:35.112650+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -311,17 +311,17 @@
       "position": 42
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 43
-    },
-    {
       "videoId": "R3N_vMzQpwA",
       "title": "Andien - Naksir (Official Music Video)",
       "channel": "Andien",
       "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
+      "position": 43
+    },
+    {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
       "position": 44
     },
     {
