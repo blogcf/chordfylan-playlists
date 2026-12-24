@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CJDzstkGir7X7AMICICiktkGEAE=&rs=AOn4CLB_nalMhwevN2tFsGXKL0AvFv6UyA&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIzNtNkGir7X7AMICICiktkGEAE=&rs=AOn4CLBBWGCPohslQAcK-0N9K5pglQ0iSg&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-24T06:22:30.884587+00:00",
+  "updatedAt": "2026-12-24T14:08:21.777694+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "mc741Bai-UE",
-      "title": "Tanda Cinta",
-      "channel": "Kaleb J - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "zKT2e-d3J-w",
       "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
       "channel": "HITS Records",
       "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "mc741Bai-UE",
+      "title": "Tanda Cinta",
+      "channel": "Kaleb J - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
       "position": 26
     },
     {
