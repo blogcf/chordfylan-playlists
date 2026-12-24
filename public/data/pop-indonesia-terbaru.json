@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CIzNtNkGir7X7AMICICiktkGEAE=&rs=AOn4CLBBWGCPohslQAcK-0N9K5pglQ0iSg&v=1797558528",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CPDHttkGir7X7AMICICiktkGEAE=&rs=AOn4CLCwuGBlWFTa292DW-wyO9lEyF82Wg&v=1797558528",
   "sourceCount": 80,
-  "updatedAt": "2026-12-24T14:08:21.777694+00:00",
+  "updatedAt": "2026-12-24T23:04:08.261193+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -122,31 +122,31 @@
       "position": 15
     },
     {
-      "videoId": "2BgtEVcRFZE",
-      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
-      "channel": "Fadhilah Intan",
-      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "3ZhCLSFwTT8",
       "title": "“Yang Terindah” - Michela Thea Official Music Video ( cipt. Andi Budiawan)",
       "channel": "Michela Thea",
       "thumbnail": "https://i.ytimg.com/vi/3ZhCLSFwTT8/mqdefault.jpg",
-      "position": 17
+      "position": 16
     },
     {
-      "videoId": "5-svcdENi30",
-      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
-      "position": 18
+      "videoId": "2BgtEVcRFZE",
+      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
+      "channel": "Fadhilah Intan",
+      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
+      "position": 17
     },
     {
       "videoId": "_Q7U1ld6qOI",
       "title": "Paul Aro - Wajah Mimpi (Official Video)",
       "channel": "Paul Aro",
       "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
+      "position": 18
+    },
+    {
+      "videoId": "5-svcdENi30",
+      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
       "position": 19
     },
     {
@@ -185,17 +185,17 @@
       "position": 24
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 25
-    },
-    {
       "videoId": "mc741Bai-UE",
       "title": "Tanda Cinta",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/mc741Bai-UE/mqdefault.jpg",
+      "position": 25
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 26
     },
     {
@@ -269,17 +269,17 @@
       "position": 36
     },
     {
-      "videoId": "Y9ViGSjfhQw",
-      "title": "Aku Yang Lebih Dulu",
-      "channel": "Dudy Oris - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "4FvT2EeArNg",
       "title": "Yang Pernah Indah",
       "channel": "Niki Becker - Topic",
       "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "Y9ViGSjfhQw",
+      "title": "Aku Yang Lebih Dulu",
+      "channel": "Dudy Oris - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
       "position": 38
     },
     {
