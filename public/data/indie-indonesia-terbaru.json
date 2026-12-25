@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CLyYuNkGir7X7AMICLWqkNkGEAE=&rs=AOn4CLDVqPOLn2WGTXD1PZWv4HampjXkJw&v=1797526837",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CKzzutkGir7X7AMICLWqkNkGEAE=&rs=AOn4CLBxJgQM3ALi9UKbXWUM3VhqpBVShQ&v=1797526837",
   "sourceCount": 60,
-  "updatedAt": "2026-12-25T06:25:05.215342+00:00",
+  "updatedAt": "2026-12-25T18:49:32.743815+00:00",
   "songs": [
     {
       "videoId": "ieBvF8FJds0",
@@ -171,17 +171,17 @@
       "position": 22
     },
     {
-      "videoId": "gG410Kiwl5Q",
-      "title": "TheOvertunes - Beralih (Official Lyric Video)",
-      "channel": "TheOvertunes",
-      "thumbnail": "https://i.ytimg.com/vi/gG410Kiwl5Q/mqdefault.jpg",
-      "position": 23
-    },
-    {
       "videoId": "S0QJTDBf3SE",
       "title": "permata hatiku",
       "channel": "Daun Jatuh - Topic",
       "thumbnail": "https://i.ytimg.com/vi/S0QJTDBf3SE/mqdefault.jpg",
+      "position": 23
+    },
+    {
+      "videoId": "gG410Kiwl5Q",
+      "title": "TheOvertunes - Beralih (Official Lyric Video)",
+      "channel": "TheOvertunes",
+      "thumbnail": "https://i.ytimg.com/vi/gG410Kiwl5Q/mqdefault.jpg",
       "position": 24
     },
     {
@@ -192,17 +192,17 @@
       "position": 25
     },
     {
-      "videoId": "d176Ll6TaZ0",
-      "title": "The World Today",
-      "channel": "Themilo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
-      "position": 26
-    },
-    {
       "videoId": "MDwurBF-vaQ",
       "title": "Dimas M - Terlanjur Lama",
       "channel": "Dimas M",
       "thumbnail": "https://i.ytimg.com/vi/MDwurBF-vaQ/mqdefault.jpg",
+      "position": 26
+    },
+    {
+      "videoId": "d176Ll6TaZ0",
+      "title": "The World Today",
+      "channel": "Themilo - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/d176Ll6TaZ0/mqdefault.jpg",
       "position": 27
     },
     {
@@ -227,38 +227,38 @@
       "position": 30
     },
     {
+      "videoId": "zaqIjFOSuh8",
+      "title": "THE BRANDALS feat. SUKATANI - JARI KASAR (Official Music Video)",
+      "channel": "The Brandals",
+      "thumbnail": "https://i.ytimg.com/vi/zaqIjFOSuh8/mqdefault.jpg",
+      "position": 31
+    },
+    {
       "videoId": "JVYVBL_Tq2g",
       "title": "buram",
       "channel": "Drizzly - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JVYVBL_Tq2g/mqdefault.jpg",
-      "position": 31
+      "position": 32
     },
     {
       "videoId": "sUHH6kucs7E",
       "title": "Ninety Horsepower - Jangan Mati Hari Ini (Official Music Video)",
       "channel": "Ninety Horsepower Official",
       "thumbnail": "https://i.ytimg.com/vi/sUHH6kucs7E/mqdefault.jpg",
-      "position": 32
+      "position": 33
     },
     {
       "videoId": "5uwQ0tSexrM",
       "title": "Semasa",
       "channel": "Rio Clappy - Topic",
       "thumbnail": "https://i.ytimg.com/vi/5uwQ0tSexrM/mqdefault.jpg",
-      "position": 33
+      "position": 34
     },
     {
       "videoId": "QYNswITGRa4",
       "title": "Zeke and The Popo - The Sky is The Limit (official music video)",
       "channel": "Zeke and the Popo",
       "thumbnail": "https://i.ytimg.com/vi/QYNswITGRa4/mqdefault.jpg",
-      "position": 34
-    },
-    {
-      "videoId": "n_Fk82dFs_o",
-      "title": "Navicula - Rumah",
-      "channel": "Navicula Music",
-      "thumbnail": "https://i.ytimg.com/vi/n_Fk82dFs_o/mqdefault.jpg",
       "position": 35
     },
     {
@@ -269,52 +269,52 @@
       "position": 36
     },
     {
+      "videoId": "n_Fk82dFs_o",
+      "title": "Navicula - Rumah",
+      "channel": "Navicula Music",
+      "thumbnail": "https://i.ytimg.com/vi/n_Fk82dFs_o/mqdefault.jpg",
+      "position": 37
+    },
+    {
       "videoId": "o-ePFlAgdyc",
       "title": "Arah Pulang - Kemarau dan Sang Penghujan | Official Lyric Video",
       "channel": "Aquarius Musikindo",
       "thumbnail": "https://i.ytimg.com/vi/o-ePFlAgdyc/mqdefault.jpg",
-      "position": 37
+      "position": 38
     },
     {
       "videoId": "CJdE3TosBC8",
       "title": "Ravi Andika - Bulan Biru (Official Lyric Video)",
       "channel": "Ravi Andika",
       "thumbnail": "https://i.ytimg.com/vi/CJdE3TosBC8/mqdefault.jpg",
-      "position": 38
+      "position": 39
     },
     {
       "videoId": "sXUe22wn3wE",
       "title": "Safe Around You",
       "channel": "Blind Phase - Topic",
       "thumbnail": "https://i.ytimg.com/vi/sXUe22wn3wE/mqdefault.jpg",
-      "position": 39
+      "position": 40
     },
     {
       "videoId": "6l-rPyrRcU4",
       "title": "Love Radius",
       "channel": "raindra - Topic",
       "thumbnail": "https://i.ytimg.com/vi/6l-rPyrRcU4/mqdefault.jpg",
-      "position": 40
+      "position": 41
     },
     {
       "videoId": "r0j_G3Rtwbs",
       "title": "Rengkah",
       "channel": "Deep Ocean - Topic",
       "thumbnail": "https://i.ytimg.com/vi/r0j_G3Rtwbs/mqdefault.jpg",
-      "position": 41
+      "position": 42
     },
     {
       "videoId": "OZyx4drNwAM",
       "title": "HAVVA - #1 or Don't (OFFICIAL LYRIC VIDEO)",
       "channel": "HAVVA",
       "thumbnail": "https://i.ytimg.com/vi/OZyx4drNwAM/mqdefault.jpg",
-      "position": 42
-    },
-    {
-      "videoId": "tjiWjDVPWI4",
-      "title": "Ketahuan Sedunia",
-      "channel": "Dhira Bongs - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/tjiWjDVPWI4/mqdefault.jpg",
       "position": 43
     },
     {
@@ -339,10 +339,10 @@
       "position": 46
     },
     {
-      "videoId": "RriKmF4xM1E",
-      "title": "Kelas Pagi",
-      "channel": "Kapal Udara - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/RriKmF4xM1E/mqdefault.jpg",
+      "videoId": "l6qt8Wsu9iA",
+      "title": "Dhira Bongs - Ketahuan Sedunia (Official Music Video)",
+      "channel": "Dhira Bongs",
+      "thumbnail": "https://i.ytimg.com/vi/l6qt8Wsu9iA/mqdefault.jpg",
       "position": 47
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "6UZwy-gFwa8",
-      "title": "Masih Ada Kamu",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/6UZwy-gFwa8/mqdefault.jpg",
+      "videoId": "RriKmF4xM1E",
+      "title": "Kelas Pagi",
+      "channel": "Kapal Udara - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/RriKmF4xM1E/mqdefault.jpg",
       "position": 49
     }
   ]
