@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLi0vdkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLC9Nb8fR43HOkKaxszO_DdJtQ6x6g&v=1798237226",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKyAv9kGir7X7AMICKrYu9kGEAE=&rs=AOn4CLC3USl71pzkvFVLtVyeXbxcp6jUsw&v=1798237226",
   "sourceCount": 83,
-  "updatedAt": "2026-12-26T06:12:01.760447+00:00",
+  "updatedAt": "2026-12-26T13:25:51.958703+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -136,31 +136,31 @@
       "position": 17
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 18
-    },
-    {
       "videoId": "5-svcdENi30",
       "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
-      "position": 19
+      "position": 18
     },
     {
-      "videoId": "ye-N55HW_E4",
-      "title": "Dunia Boleh Nanti",
-      "channel": "Rio Lahskart - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
-      "position": 20
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
+      "position": 19
     },
     {
       "videoId": "UYDb8UvAVCc",
       "title": "KELJO - Sesakit Itu (Official Lyrics Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/UYDb8UvAVCc/mqdefault.jpg",
+      "position": 20
+    },
+    {
+      "videoId": "ye-N55HW_E4",
+      "title": "Dunia Boleh Nanti",
+      "channel": "Rio Lahskart - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
       "position": 21
     },
     {
