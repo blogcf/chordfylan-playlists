@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKzzutkGir7X7AMICICiktkGEAE=&rs=AOn4CLC1vJWPN7Vumtv2qAJNmAa_2wppUw&v=1797558528",
-  "sourceCount": 80,
-  "updatedAt": "2026-12-25T18:49:32.294230+00:00",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CLi0vdkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLC9Nb8fR43HOkKaxszO_DdJtQ6x6g&v=1798237226",
+  "sourceCount": 83,
+  "updatedAt": "2026-12-26T06:12:01.760447+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -17,31 +17,31 @@
       "position": 0
     },
     {
+      "videoId": "_2AuKhuIx8c",
+      "title": "Nike Ardilla & Andi Rianto - Bintang Kehidupan (Official Music Video)",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/_2AuKhuIx8c/mqdefault.jpg",
+      "position": 1
+    },
+    {
+      "videoId": "VZS-W_n0JkI",
+      "title": "Astrid Feat. Arlan - Jadi Orang Baik (Our Little Ones Version)",
+      "channel": "AstriD Music",
+      "thumbnail": "https://i.ytimg.com/vi/VZS-W_n0JkI/mqdefault.jpg",
+      "position": 2
+    },
+    {
+      "videoId": "sE2ufKTzGxg",
+      "title": "Without You",
+      "channel": "Mario A - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/sE2ufKTzGxg/mqdefault.jpg",
+      "position": 3
+    },
+    {
       "videoId": "_KDO-aiIeJg",
       "title": "YAPPING - AVIWKILA (OFFICIAL LYRIC VIDEO)",
       "channel": "Aviwkila",
       "thumbnail": "https://i.ytimg.com/vi/_KDO-aiIeJg/mqdefault.jpg",
-      "position": 1
-    },
-    {
-      "videoId": "U6EBjGsEt9A",
-      "title": "Persona",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/U6EBjGsEt9A/mqdefault.jpg",
-      "position": 2
-    },
-    {
-      "videoId": "EWS4zMGGZGg",
-      "title": "Hasrat",
-      "channel": "Farah Khalisha - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/EWS4zMGGZGg/mqdefault.jpg",
-      "position": 3
-    },
-    {
-      "videoId": "atDGvX9G7bk",
-      "title": "Sahabat Rasa Kekasih",
-      "channel": "Ilir 7 - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/atDGvX9G7bk/mqdefault.jpg",
       "position": 4
     },
     {
@@ -248,115 +248,115 @@
       "position": 33
     },
     {
-      "videoId": "DmHeChPunIY",
-      "title": "Mawar de Jongh - Oh Semoga | Visualizer",
-      "channel": "Trinity Optima Production",
-      "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
-      "position": 34
-    },
-    {
       "videoId": "_pH_JZrZ25g",
       "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
+      "position": 34
+    },
+    {
+      "videoId": "DmHeChPunIY",
+      "title": "Mawar de Jongh - Oh Semoga | Visualizer",
+      "channel": "Trinity Optima Production",
+      "thumbnail": "https://i.ytimg.com/vi/DmHeChPunIY/mqdefault.jpg",
       "position": 35
+    },
+    {
+      "videoId": "atDGvX9G7bk",
+      "title": "Sahabat Rasa Kekasih",
+      "channel": "Ilir 7 - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/atDGvX9G7bk/mqdefault.jpg",
+      "position": 36
     },
     {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
-      "position": 36
+      "position": 37
     },
     {
       "videoId": "4FvT2EeArNg",
       "title": "Yang Pernah Indah",
       "channel": "Niki Becker - Topic",
       "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
-      "position": 37
+      "position": 38
     },
     {
       "videoId": "FRewI3Mq6MU",
       "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
       "channel": "Emotion Entertainment",
       "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
-      "position": 38
+      "position": 39
     },
     {
       "videoId": "Y9ViGSjfhQw",
       "title": "Aku Yang Lebih Dulu",
       "channel": "Dudy Oris - Topic",
       "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 39
+      "position": 40
     },
     {
       "videoId": "FskOzFAE_o0",
       "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
-      "position": 40
+      "position": 41
     },
     {
       "videoId": "Z4YYizJ-ojI",
       "title": "FABIO ASHER - APA? APA? APA? (OFFICIAL MUSIC VIDEO)",
       "channel": "Fabio Asher",
       "thumbnail": "https://i.ytimg.com/vi/Z4YYizJ-ojI/mqdefault.jpg",
-      "position": 41
+      "position": 42
     },
     {
       "videoId": "k-1kemq4M4E",
       "title": "Tidak Apa-apa",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 42
+      "position": 43
     },
     {
       "videoId": "4lEmo0Vo8Os",
       "title": "MANTRA NUSANTARA - AVIWKILA (Official Lyric Video)",
       "channel": "Aviwkila",
       "thumbnail": "https://i.ytimg.com/vi/4lEmo0Vo8Os/mqdefault.jpg",
-      "position": 43
+      "position": 44
     },
     {
       "videoId": "exJc3UYW8Cg",
       "title": "MALIQ & D'Essentials - Life is Madness (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/exJc3UYW8Cg/mqdefault.jpg",
-      "position": 44
+      "position": 45
     },
     {
       "videoId": "8qf8P62O7w4",
       "title": "Setengahku Dirimu",
       "channel": "Waode - Topic",
       "thumbnail": "https://i.ytimg.com/vi/8qf8P62O7w4/mqdefault.jpg",
-      "position": 45
+      "position": 46
     },
     {
       "videoId": "CFx2zEtKNlQ",
       "title": "Giant Jay Ft. Dewanda Pratama  - Kalau Aku Lebih Darinya (Official Music Video)",
       "channel": "POP ART | On Behalf Of HP MUSIC",
       "thumbnail": "https://i.ytimg.com/vi/CFx2zEtKNlQ/mqdefault.jpg",
-      "position": 46
+      "position": 47
     },
     {
       "videoId": "aCPfrVDJH-A",
       "title": "Forevermore",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
-      "position": 47
+      "position": 48
     },
     {
       "videoId": "81vomvOuNI8",
       "title": "Rendy Pandugo - Seribu Purnama (Official Lyric Video)",
       "channel": "Rendy Pandugo",
       "thumbnail": "https://i.ytimg.com/vi/81vomvOuNI8/mqdefault.jpg",
-      "position": 48
-    },
-    {
-      "videoId": "yFs1UytPgMo",
-      "title": "Raissa Anggiani - Selasa Lalu (Official Visualizer)",
-      "channel": "RaissaAnggianiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/yFs1UytPgMo/mqdefault.jpg",
       "position": 49
     }
   ]
