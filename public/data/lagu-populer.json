@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKyAv9kGir7X7AMICOrcu9kGEAE=&rs=AOn4CLAalvDQO8FDIsGz_XTc6ITcZiG-Ig&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CODxwNkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLDZBUThE25VawDIfCL_BBRKHewNmw&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-26T13:25:51.512255+00:00",
+  "updatedAt": "2026-12-26T22:01:24.253301+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -122,17 +122,17 @@
       "position": 15
     },
     {
-      "videoId": "ks27-0q-Hrc",
-      "title": "Gloria Jessica, Ade Govinda - Terbelah Jadi Dua (Official Music Video)",
-      "channel": "Ade Nurulianto",
-      "thumbnail": "https://i.ytimg.com/vi/ks27-0q-Hrc/mqdefault.jpg",
-      "position": 16
-    },
-    {
       "videoId": "l_LF62caYYo",
       "title": "WIJAYA 80, Yovie Widianto - Cinta Sudah Lewat (Official Music Video)",
       "channel": "WIJAYA 80",
       "thumbnail": "https://i.ytimg.com/vi/l_LF62caYYo/mqdefault.jpg",
+      "position": 16
+    },
+    {
+      "videoId": "ks27-0q-Hrc",
+      "title": "Gloria Jessica, Ade Govinda - Terbelah Jadi Dua (Official Music Video)",
+      "channel": "Ade Nurulianto",
+      "thumbnail": "https://i.ytimg.com/vi/ks27-0q-Hrc/mqdefault.jpg",
       "position": 17
     },
     {
@@ -206,17 +206,17 @@
       "position": 27
     },
     {
-      "videoId": "U1BDaJkCRKQ",
-      "title": "[MV] Ayo Senyumlah - JKT48",
-      "channel": "JKT48",
-      "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
-      "position": 28
-    },
-    {
       "videoId": "VH8FsN-OI0k",
       "title": "Rony Parulian - Wals Akhir Zaman (Official Music Video)",
       "channel": "Rony Parulian",
       "thumbnail": "https://i.ytimg.com/vi/VH8FsN-OI0k/mqdefault.jpg",
+      "position": 28
+    },
+    {
+      "videoId": "U1BDaJkCRKQ",
+      "title": "[MV] Ayo Senyumlah - JKT48",
+      "channel": "JKT48",
+      "thumbnail": "https://i.ytimg.com/vi/U1BDaJkCRKQ/mqdefault.jpg",
       "position": 29
     },
     {
