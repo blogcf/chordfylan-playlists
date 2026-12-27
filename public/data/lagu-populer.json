@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CLTQwtkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLBighV0XL6q51EYMwRevUsNm4rZGA&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CISoxNkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLAmxdHReoiIjfYIWV6WM1SVs4snRQ&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-27T05:58:57.833274+00:00",
+  "updatedAt": "2026-12-27T13:36:46.331865+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -87,24 +87,24 @@
       "position": 10
     },
     {
+      "videoId": "EUG0C05gCkw",
+      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 11
+    },
+    {
       "videoId": "liVmYVkSV1M",
       "title": "Piche Kota - Bahagia Lagi (Official Music Video)",
       "channel": "Piche Kota",
       "thumbnail": "https://i.ytimg.com/vi/liVmYVkSV1M/mqdefault.jpg",
-      "position": 11
+      "position": 12
     },
     {
       "videoId": "dsOGH_ZBdCM",
       "title": "Masa ini, Nanti, dan Masa Indah Lainnya",
       "channel": "Nuca - Topic",
       "thumbnail": "https://i.ytimg.com/vi/dsOGH_ZBdCM/mqdefault.jpg",
-      "position": 12
-    },
-    {
-      "videoId": "EUG0C05gCkw",
-      "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
       "position": 13
     },
     {
@@ -325,17 +325,17 @@
       "position": 44
     },
     {
-      "videoId": "5-svcdENi30",
-      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
-      "channel": "Budi Doremi",
-      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
-      "position": 45
-    },
-    {
       "videoId": "pgctulw9RQc",
       "title": "[MV] Bagai Cinta Pertama - JKT48 Trainee",
       "channel": "JKT48",
       "thumbnail": "https://i.ytimg.com/vi/pgctulw9RQc/mqdefault.jpg",
+      "position": 45
+    },
+    {
+      "videoId": "5-svcdENi30",
+      "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
+      "channel": "Budi Doremi",
+      "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
       "position": 46
     },
     {
