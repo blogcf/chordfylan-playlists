@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CMSPyNkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLCbCCfTkt8l652e1kK38yH3a5cfSw&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CMDKy9kGir7X7AMICOrcu9kGEAE=&rs=AOn4CLCPnKg5aXvUpDQNMcT14F1So9NBCg&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-28T06:55:32.521920+00:00",
+  "updatedAt": "2026-12-28T22:41:25.756789+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -80,17 +80,17 @@
       "position": 9
     },
     {
-      "videoId": "UCDI0rblZQs",
-      "title": "no na - rollerblade (Official Music Video)",
-      "channel": "no na",
-      "thumbnail": "https://i.ytimg.com/vi/UCDI0rblZQs/mqdefault.jpg",
-      "position": 10
-    },
-    {
       "videoId": "EUG0C05gCkw",
       "title": "Budi Doremi - Sabda Cinta (Official Lyric Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/EUG0C05gCkw/mqdefault.jpg",
+      "position": 10
+    },
+    {
+      "videoId": "UCDI0rblZQs",
+      "title": "no na - rollerblade (Official Music Video)",
+      "channel": "no na",
+      "thumbnail": "https://i.ytimg.com/vi/UCDI0rblZQs/mqdefault.jpg",
       "position": 11
     },
     {

@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CMSPyNkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLAsqd-pVxeiV1y4eOi4PJEIiIsciw&v=1798237226",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CMDKy9kGir7X7AMICKrYu9kGEAE=&rs=AOn4CLC8_iuLOvNJBPYdbV1EizlIkFe9Gg&v=1798237226",
   "sourceCount": 83,
-  "updatedAt": "2026-12-28T06:55:33.000401+00:00",
+  "updatedAt": "2026-12-28T22:41:26.152695+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -157,17 +157,17 @@
       "position": 20
     },
     {
-      "videoId": "ye-N55HW_E4",
-      "title": "Dunia Boleh Nanti",
-      "channel": "Rio Lahskart - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
-      "position": 21
-    },
-    {
       "videoId": "m6F9I5Yf6Z0",
       "title": "Anggi Marito - Jarimu (Offical Video)",
       "channel": "Anggi Marito",
       "thumbnail": "https://i.ytimg.com/vi/m6F9I5Yf6Z0/mqdefault.jpg",
+      "position": 21
+    },
+    {
+      "videoId": "ye-N55HW_E4",
+      "title": "Dunia Boleh Nanti",
+      "channel": "Rio Lahskart - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/ye-N55HW_E4/mqdefault.jpg",
       "position": 22
     },
     {
@@ -178,31 +178,31 @@
       "position": 23
     },
     {
-      "videoId": "XmLbUPr6b2Q",
-      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
-      "channel": "MarioGKlauVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
-      "position": 24
-    },
-    {
       "videoId": "y2w-ai_jdMs",
       "title": "Bebi Romeo & Syabila - Tiada Duanya (Official Music Video)",
       "channel": "POPS Music Indonesia",
       "thumbnail": "https://i.ytimg.com/vi/y2w-ai_jdMs/mqdefault.jpg",
-      "position": 25
+      "position": 24
     },
     {
-      "videoId": "zKT2e-d3J-w",
-      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
-      "channel": "HITS Records",
-      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
-      "position": 26
+      "videoId": "XmLbUPr6b2Q",
+      "title": "Mario G Klau, Lyodra - Gemini (Official Visualizer)",
+      "channel": "MarioGKlauVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/XmLbUPr6b2Q/mqdefault.jpg",
+      "position": 25
     },
     {
       "videoId": "uzV-aToTmMc",
       "title": "Lyodra - Pintu Hati (Official Video)",
       "channel": "Lyodra Official",
       "thumbnail": "https://i.ytimg.com/vi/uzV-aToTmMc/mqdefault.jpg",
+      "position": 26
+    },
+    {
+      "videoId": "zKT2e-d3J-w",
+      "title": "CELYNA GRACE - SIAPA AKU SEBENARNYA? (OFFICIAL MUSIC VIDEO)",
+      "channel": "HITS Records",
+      "thumbnail": "https://i.ytimg.com/vi/zKT2e-d3J-w/mqdefault.jpg",
       "position": 27
     },
     {
@@ -276,38 +276,38 @@
       "position": 37
     },
     {
-      "videoId": "FRewI3Mq6MU",
-      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
-      "channel": "Emotion Entertainment",
-      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
-      "position": 38
-    },
-    {
       "videoId": "4FvT2EeArNg",
       "title": "Yang Pernah Indah",
       "channel": "Niki Becker - Topic",
       "thumbnail": "https://i.ytimg.com/vi/4FvT2EeArNg/mqdefault.jpg",
-      "position": 39
+      "position": 38
     },
     {
-      "videoId": "Y9ViGSjfhQw",
-      "title": "Aku Yang Lebih Dulu",
-      "channel": "Dudy Oris - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
-      "position": 40
+      "videoId": "FRewI3Mq6MU",
+      "title": "Adrian Khalif - Kita Yang Mesra (Official Music Video)",
+      "channel": "Emotion Entertainment",
+      "thumbnail": "https://i.ytimg.com/vi/FRewI3Mq6MU/mqdefault.jpg",
+      "position": 39
     },
     {
       "videoId": "Z4YYizJ-ojI",
       "title": "FABIO ASHER - APA? APA? APA? (OFFICIAL MUSIC VIDEO)",
       "channel": "Fabio Asher",
       "thumbnail": "https://i.ytimg.com/vi/Z4YYizJ-ojI/mqdefault.jpg",
-      "position": 41
+      "position": 40
     },
     {
       "videoId": "FskOzFAE_o0",
       "title": "KELJO, Trisouls - Menunggu (Official Lyric Video)",
       "channel": "KELJO",
       "thumbnail": "https://i.ytimg.com/vi/FskOzFAE_o0/mqdefault.jpg",
+      "position": 41
+    },
+    {
+      "videoId": "Y9ViGSjfhQw",
+      "title": "Aku Yang Lebih Dulu",
+      "channel": "Dudy Oris - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ViGSjfhQw/mqdefault.jpg",
       "position": 42
     },
     {
