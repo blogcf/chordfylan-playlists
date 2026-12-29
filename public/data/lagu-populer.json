@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CKC-zdkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLDfpK2qtf7ZLlobWdKJ8uoEsgBXrA&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COyk0NkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLCaRgRHS6c6XWqz6p-HccsrdWAfFw&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-29T07:23:04.835137+00:00",
+  "updatedAt": "2026-12-29T20:08:23.751009+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -269,17 +269,17 @@
       "position": 36
     },
     {
-      "videoId": "KpkR77OdOeo",
-      "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
-      "channel": "Musica Studios",
-      "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "GgpMwVJYkcM",
       "title": "Salma Salsabil - maha benar (Official Music Video)",
       "channel": "Salma Salsabil",
       "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "KpkR77OdOeo",
+      "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
+      "channel": "Musica Studios",
+      "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
       "position": 38
     },
     {
@@ -346,17 +346,17 @@
       "position": 47
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
-      "position": 48
-    },
-    {
       "videoId": "2x_EYv5H68o",
       "title": "Stevan Pasaribu - Beri Aku Kesempatan (Official Music Video)",
       "channel": "Stevan Pasaribu Musica Official",
       "thumbnail": "https://i.ytimg.com/vi/2x_EYv5H68o/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "_Q7U1ld6qOI",
+      "title": "Paul Aro - Wajah Mimpi (Official Video)",
+      "channel": "Paul Aro",
+      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
       "position": 49
     }
   ]
