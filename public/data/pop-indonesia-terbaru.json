@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CMDKy9kGir7X7AMICKrYu9kGEAE=&rs=AOn4CLC8_iuLOvNJBPYdbV1EizlIkFe9Gg&v=1798237226",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CKC-zdkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLCEYtxtO8RK6L3xT89TgahrWxOCeg&v=1798237226",
   "sourceCount": 83,
-  "updatedAt": "2026-12-28T22:41:26.152695+00:00",
+  "updatedAt": "2026-12-29T07:23:05.295096+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -80,17 +80,17 @@
       "position": 9
     },
     {
-      "videoId": "f5xohXs7qwY",
-      "title": "Christie - dear pisces girlies... (Official Music Video)",
-      "channel": "Christie",
-      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
-      "position": 10
-    },
-    {
       "videoId": "PWX5obVZohk",
       "title": "Gloria Jessica, Ade Govinda - Timpang (Official Music Video)",
       "channel": "Ade Nurulianto",
       "thumbnail": "https://i.ytimg.com/vi/PWX5obVZohk/mqdefault.jpg",
+      "position": 10
+    },
+    {
+      "videoId": "f5xohXs7qwY",
+      "title": "Christie - dear pisces girlies... (Official Music Video)",
+      "channel": "Christie",
+      "thumbnail": "https://i.ytimg.com/vi/f5xohXs7qwY/mqdefault.jpg",
       "position": 11
     },
     {
@@ -255,17 +255,17 @@
       "position": 34
     },
     {
-      "videoId": "_pH_JZrZ25g",
-      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
-      "channel": "MALIQ & D'Essentials",
-      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
-      "position": 35
-    },
-    {
       "videoId": "B0dHBemiP4E",
       "title": "GME - Sudah (Official Lyric Video)",
       "channel": "GME Official",
       "thumbnail": "https://i.ytimg.com/vi/B0dHBemiP4E/mqdefault.jpg",
+      "position": 35
+    },
+    {
+      "videoId": "_pH_JZrZ25g",
+      "title": "MALIQ & D'Essentials - Arah Labuh (Official Visualizer)",
+      "channel": "MALIQ & D'Essentials",
+      "thumbnail": "https://i.ytimg.com/vi/_pH_JZrZ25g/mqdefault.jpg",
       "position": 36
     },
     {
@@ -311,17 +311,17 @@
       "position": 42
     },
     {
-      "videoId": "k-1kemq4M4E",
-      "title": "Tidak Apa-apa",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 43
-    },
-    {
       "videoId": "4lEmo0Vo8Os",
       "title": "MANTRA NUSANTARA - AVIWKILA (Official Lyric Video)",
       "channel": "Aviwkila",
       "thumbnail": "https://i.ytimg.com/vi/4lEmo0Vo8Os/mqdefault.jpg",
+      "position": 43
+    },
+    {
+      "videoId": "k-1kemq4M4E",
+      "title": "Tidak Apa-apa",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
       "position": 44
     },
     {
