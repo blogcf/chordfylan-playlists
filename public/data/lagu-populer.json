@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COyk0NkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLCaRgRHS6c6XWqz6p-HccsrdWAfFw&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COzQ0tkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLA7FwXSAuj6aibkX5PgZi1JNupSdQ&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-29T20:08:23.751009+00:00",
+  "updatedAt": "2026-12-30T06:48:21.547367+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -199,17 +199,17 @@
       "position": 26
     },
     {
-      "videoId": "emtRD5CGOts",
-      "title": "Ungu - Utara - Selatan | Official Music Video",
-      "channel": "Trinity Optima Production",
-      "thumbnail": "https://i.ytimg.com/vi/emtRD5CGOts/mqdefault.jpg",
-      "position": 27
-    },
-    {
       "videoId": "VH8FsN-OI0k",
       "title": "Rony Parulian - Wals Akhir Zaman (Official Music Video)",
       "channel": "Rony Parulian",
       "thumbnail": "https://i.ytimg.com/vi/VH8FsN-OI0k/mqdefault.jpg",
+      "position": 27
+    },
+    {
+      "videoId": "emtRD5CGOts",
+      "title": "Ungu - Utara - Selatan | Official Music Video",
+      "channel": "Trinity Optima Production",
+      "thumbnail": "https://i.ytimg.com/vi/emtRD5CGOts/mqdefault.jpg",
       "position": 28
     },
     {
@@ -269,17 +269,17 @@
       "position": 36
     },
     {
-      "videoId": "GgpMwVJYkcM",
-      "title": "Salma Salsabil - maha benar (Official Music Video)",
-      "channel": "Salma Salsabil",
-      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
-      "position": 37
-    },
-    {
       "videoId": "KpkR77OdOeo",
       "title": "Ariel NOAH & Raisa - senang dengar suaramu lagi (OST. Dilan ITB 1997) | Official Music Video",
       "channel": "Musica Studios",
       "thumbnail": "https://i.ytimg.com/vi/KpkR77OdOeo/mqdefault.jpg",
+      "position": 37
+    },
+    {
+      "videoId": "GgpMwVJYkcM",
+      "title": "Salma Salsabil - maha benar (Official Music Video)",
+      "channel": "Salma Salsabil",
+      "thumbnail": "https://i.ytimg.com/vi/GgpMwVJYkcM/mqdefault.jpg",
       "position": 38
     },
     {
@@ -353,10 +353,10 @@
       "position": 48
     },
     {
-      "videoId": "_Q7U1ld6qOI",
-      "title": "Paul Aro - Wajah Mimpi (Official Video)",
-      "channel": "Paul Aro",
-      "thumbnail": "https://i.ytimg.com/vi/_Q7U1ld6qOI/mqdefault.jpg",
+      "videoId": "Q-RAHKlwTXw",
+      "title": "Tohpati, Fabio Asher - Cinta Kita (Official Music Video)",
+      "channel": "TohpatiVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/Q-RAHKlwTXw/mqdefault.jpg",
       "position": 49
     }
   ]
