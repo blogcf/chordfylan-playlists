@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=COzQ0tkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLA7FwXSAuj6aibkX5PgZi1JNupSdQ&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CJC81dkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLAzBsX_UAWFGT_YERfx5UmhuzoGMQ&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2026-12-30T06:48:21.547367+00:00",
+  "updatedAt": "2026-12-30T19:42:58.331590+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "tSA-rz_bsSg",
-      "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
-      "channel": "Piche Kota",
-      "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "n0sxFjzZLIw",
       "title": "SPONTAN ( tanpa ) UHUY! – DEABDIL ( Official Performance ) | Alah Alah ... Kok Bisa Ya",
       "channel": "DÉABDIL",
       "thumbnail": "https://i.ytimg.com/vi/n0sxFjzZLIw/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "tSA-rz_bsSg",
+      "title": "Piche Kota - Sedikit Lebih Lama (Official Music Video)",
+      "channel": "Piche Kota",
+      "thumbnail": "https://i.ytimg.com/vi/tSA-rz_bsSg/mqdefault.jpg",
       "position": 20
     },
     {

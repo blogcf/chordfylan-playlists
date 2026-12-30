@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/pop-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Pop",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=COzQ0tkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLDwUw_cpb_2P3ACBEfsNdYGRndq4w&v=1798237226",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kxD6vQQG7kmVW9tPuJ-ju24VmLDLRd3os/maxresdefault.jpg?sqp=CJC81dkGir7X7AMICKrYu9kGEAE=&rs=AOn4CLA1bJt6HWk_MaWpqN2xmC5B3_cyGg&v=1798237226",
   "sourceCount": 83,
-  "updatedAt": "2026-12-30T06:48:22.065966+00:00",
+  "updatedAt": "2026-12-30T19:42:58.771183+00:00",
   "songs": [
     {
       "videoId": "1YvQvipn3A8",
@@ -129,17 +129,17 @@
       "position": 16
     },
     {
-      "videoId": "2BgtEVcRFZE",
-      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
-      "channel": "Fadhilah Intan",
-      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
-      "position": 17
-    },
-    {
       "videoId": "5-svcdENi30",
       "title": "Budi Doremi - Tetap Diriku (Official Visualizer) | Album Titik Pulang",
       "channel": "Budi Doremi",
       "thumbnail": "https://i.ytimg.com/vi/5-svcdENi30/mqdefault.jpg",
+      "position": 17
+    },
+    {
+      "videoId": "2BgtEVcRFZE",
+      "title": "Fadhilah Intan - Hampir Jadi Selamanya (Official Music Video)",
+      "channel": "Fadhilah Intan",
+      "thumbnail": "https://i.ytimg.com/vi/2BgtEVcRFZE/mqdefault.jpg",
       "position": 18
     },
     {
@@ -318,17 +318,17 @@
       "position": 43
     },
     {
-      "videoId": "k-1kemq4M4E",
-      "title": "Tidak Apa-apa",
-      "channel": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
-      "position": 44
-    },
-    {
       "videoId": "exJc3UYW8Cg",
       "title": "MALIQ & D'Essentials - Life is Madness (Official Visualizer)",
       "channel": "MALIQ & D'Essentials",
       "thumbnail": "https://i.ytimg.com/vi/exJc3UYW8Cg/mqdefault.jpg",
+      "position": 44
+    },
+    {
+      "videoId": "k-1kemq4M4E",
+      "title": "Tidak Apa-apa",
+      "channel": "Release - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/k-1kemq4M4E/mqdefault.jpg",
       "position": 45
     },
     {
@@ -339,24 +339,24 @@
       "position": 46
     },
     {
-      "videoId": "CFx2zEtKNlQ",
-      "title": "Giant Jay Ft. Dewanda Pratama  - Kalau Aku Lebih Darinya (Official Music Video)",
-      "channel": "POP ART | On Behalf Of HP MUSIC",
-      "thumbnail": "https://i.ytimg.com/vi/CFx2zEtKNlQ/mqdefault.jpg",
-      "position": 47
-    },
-    {
       "videoId": "aCPfrVDJH-A",
       "title": "Forevermore",
       "channel": "Kaleb J - Topic",
       "thumbnail": "https://i.ytimg.com/vi/aCPfrVDJH-A/mqdefault.jpg",
-      "position": 48
+      "position": 47
     },
     {
       "videoId": "81vomvOuNI8",
       "title": "Rendy Pandugo - Seribu Purnama (Official Lyric Video)",
       "channel": "Rendy Pandugo",
       "thumbnail": "https://i.ytimg.com/vi/81vomvOuNI8/mqdefault.jpg",
+      "position": 48
+    },
+    {
+      "videoId": "FmBlbqgouVc",
+      "title": "Titi DJ, Winky Wiryawan - Gelagat Indah (Official Music Video)",
+      "channel": "TITI DJ",
+      "thumbnail": "https://i.ytimg.com/vi/FmBlbqgouVc/mqdefault.jpg",
       "position": 49
     }
   ]
