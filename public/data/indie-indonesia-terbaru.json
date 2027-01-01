@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/indie-indonesia-terbaru.html",
   "sourceTitle": "Fresh Indonesian Indie",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CJTm2tkGir7X7AMICJrbu9kGEAE=&rs=AOn4CLCN3gI536Ej0OqoN2j3RoQ9YqliGA&v=1798237594",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_kmeSK0196PqJxBLa6gb78Lg8rbG8NwIp8/maxresdefault.jpg?sqp=CMii3dkGir7X7AMICJrbu9kGEAE=&rs=AOn4CLDSATvOhDPJqf9ihtluXLYcaXNzyg&v=1798237594",
   "sourceCount": 63,
-  "updatedAt": "2026-12-31T19:58:25.818907+00:00",
+  "updatedAt": "2027-01-01T07:13:28.061244+00:00",
   "songs": [
     {
       "videoId": "ieBvF8FJds0",
@@ -143,17 +143,17 @@
       "position": 18
     },
     {
-      "videoId": "lIfaMSvIkz0",
-      "title": "The Best Thing (Alt Version 2026)",
-      "channel": "Mocca - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/lIfaMSvIkz0/mqdefault.jpg",
-      "position": 19
-    },
-    {
       "videoId": "ZK8dboHDw5Y",
       "title": "Mitty Zasia - Anggap Kita Sudah Berhasil (Official Music Video)",
       "channel": "Mitty Zasia",
       "thumbnail": "https://i.ytimg.com/vi/ZK8dboHDw5Y/mqdefault.jpg",
+      "position": 19
+    },
+    {
+      "videoId": "lIfaMSvIkz0",
+      "title": "The Best Thing (Alt Version 2026)",
+      "channel": "Mocca - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/lIfaMSvIkz0/mqdefault.jpg",
       "position": 20
     },
     {
@@ -164,24 +164,24 @@
       "position": 21
     },
     {
+      "videoId": "39ucDGrwQlo",
+      "title": "Endah N Rhesa - Matahari [Video Lirik]",
+      "channel": "ENDAH N RHESA",
+      "thumbnail": "https://i.ytimg.com/vi/39ucDGrwQlo/mqdefault.jpg",
+      "position": 22
+    },
+    {
       "videoId": "0upVFMYgvpE",
       "title": "Assia Keva - Ibu (Official Lyric Video)",
       "channel": "Assia Keva",
       "thumbnail": "https://i.ytimg.com/vi/0upVFMYgvpE/mqdefault.jpg",
-      "position": 22
+      "position": 23
     },
     {
       "videoId": "JDJFH459ico",
       "title": "Ambivalensi",
       "channel": "Release - Topic",
       "thumbnail": "https://i.ytimg.com/vi/JDJFH459ico/mqdefault.jpg",
-      "position": 23
-    },
-    {
-      "videoId": "39ucDGrwQlo",
-      "title": "Endah N Rhesa - Matahari [Video Lirik]",
-      "channel": "ENDAH N RHESA",
-      "thumbnail": "https://i.ytimg.com/vi/39ucDGrwQlo/mqdefault.jpg",
       "position": 24
     },
     {
@@ -241,17 +241,17 @@
       "position": 32
     },
     {
-      "videoId": "zaqIjFOSuh8",
-      "title": "THE BRANDALS feat. SUKATANI - JARI KASAR (Official Music Video)",
-      "channel": "The Brandals",
-      "thumbnail": "https://i.ytimg.com/vi/zaqIjFOSuh8/mqdefault.jpg",
-      "position": 33
-    },
-    {
       "videoId": "zMEO60WwY8I",
       "title": "Ini Hal Biasa",
       "channel": "Eleanor Whisper - Topic",
       "thumbnail": "https://i.ytimg.com/vi/zMEO60WwY8I/mqdefault.jpg",
+      "position": 33
+    },
+    {
+      "videoId": "zaqIjFOSuh8",
+      "title": "THE BRANDALS feat. SUKATANI - JARI KASAR (Official Music Video)",
+      "channel": "The Brandals",
+      "thumbnail": "https://i.ytimg.com/vi/zaqIjFOSuh8/mqdefault.jpg",
       "position": 34
     },
     {
