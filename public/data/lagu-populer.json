@@ -5,9 +5,9 @@
   "limit": 50,
   "pageUrl": "https://www.chordfylan.com/p/lagu-populer.html",
   "sourceTitle": "Lagu POPuler",
-  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CMCL4NkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLCanNiKWityY7te732B3zxaffkYIg&v=1798237802",
+  "thumbnail": "https://i9.ytimg.com/s_p/RDCLAK5uy_mTO_y_IUPcrRrOexwFjmhx5qCtKjKnUkI/maxresdefault.jpg?sqp=CMC34tkGir7X7AMICOrcu9kGEAE=&rs=AOn4CLBxqLs_OHU7kMHpNFFA8Zet6F7bYA&v=1798237802",
   "sourceCount": 75,
-  "updatedAt": "2027-01-01T20:01:31.589410+00:00",
+  "updatedAt": "2027-01-02T06:44:31.804449+00:00",
   "songs": [
     {
       "videoId": "Jn-uRyPZaJM",
@@ -311,17 +311,17 @@
       "position": 42
     },
     {
-      "videoId": "R3N_vMzQpwA",
-      "title": "Andien - Naksir (Official Music Video)",
-      "channel": "Andien",
-      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
-      "position": 43
-    },
-    {
       "videoId": "azZTfgTifDY",
       "title": "Ariel NOAH - Ancika (OST. Dilan ITB 1997) | Official Lyric Video",
       "channel": "Musica Studios",
       "thumbnail": "https://i.ytimg.com/vi/azZTfgTifDY/mqdefault.jpg",
+      "position": 43
+    },
+    {
+      "videoId": "R3N_vMzQpwA",
+      "title": "Andien - Naksir (Official Music Video)",
+      "channel": "Andien",
+      "thumbnail": "https://i.ytimg.com/vi/R3N_vMzQpwA/mqdefault.jpg",
       "position": 44
     },
     {
